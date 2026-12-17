@@ -1,7 +1,20 @@
 {
-  "fetchedAt": "2026-12-17T03:00:45Z",
+  "fetchedAt": "2026-12-17T10:46:15Z",
   "source": "nitter.perennialte.ch",
   "tweets": [
+    {
+      "title": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M. He has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M. https://hypurrscan.io/address/0x15a4f009bb324a3fb9e361",
+      "link": "https://x.com/lookonchain/status/2133501232589467945#m",
+      "source": "@lookonchain",
+      "authorName": "Lookonchain",
+      "authorRole": "On-chain intelligence",
+      "summary": "Smart trader 0x15a4 just closed all his shorts on 30,000 $ETH ($42.25M), 1,000 $XYZ100 ($26.7M), and 200 $BTC ($9M), making $27.35M. He has completed 32 trades on #Hyperliquid with a 53% win rate and a total profit of $47.4M. hypurrscan.io/address/0x15a4\u2026",
+      "publishedAt": "2026-12-17T09:55:07+00:00",
+      "publishedTs": 1797501307.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
     {
       "title": "The \"82K-longBTC\" trader is now down $22.33M on his 600 $BTC ($26.9M) long \u2014 and still hasn't cut it. He won his previous two $BTC longs, making $9M+ in profit. But on his third long at $82,098, #Bitcoin started crashing, leaving him stuck near the top. https://hypurrscan.io/addr",
       "link": "https://x.com/lookonchain/status/2133393849066410039#m",
@@ -14,6 +27,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "True North Ep. 90: How Strategy Plans To Become A $500 Billion Company Featuring @PunterJeff and @CJ_Bitcoin. Timestamps: 00:00 - Intro 06:40 - Why Strategy Is Buying Back $STRC 17:29 - Converts Vs. Preferreds 32:01 - Yield, Liquidity And Volatility 41:46 - Breeding Out The Volat",
+      "link": "https://x.com/TNorth/status/2133381672578285775#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "True North Ep. 90: How Strategy Plans To Become A $500 Billion Company Featuring @PunterJeff and @CJ_Bitcoin . Timestamps: 00:00 - Intro 06:40 - Why Strategy Is Buying Back $STRC 17:29 - Converts Vs. Preferreds 32:01 - Yield, Liquidity And Volatility 41:46 - Breeding Out The Vola",
+      "publishedAt": "2026-12-17T02:00:01+00:00",
+      "publishedTs": 1797472801.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "Whales appear to be dumping $BTC! FalconX deposited 2,163 $BTC ($92.88M) into #Binance over the past 9 hours. Whale bc1qhp deposited 2,240 $BTC ($98.2M) into #Binance and https://Bullish.com over the past 24 hours. https://arkm.com/explorer/address/bc1qhpwg552rw2r5dravcwjjzkc40z5",
@@ -55,6 +81,45 @@
       "isRetweet": false
     },
     {
+      "title": "NEW: \ud83c\uddfa\ud83c\uddf8 Strive CEO Matt Cole says Bitcoin is \u201con track to upgrade\u201d and sees higher BTC price mid-next next year \ud83d\udc40 \u201cThink about June 2027. If the Fed is done hiking... and Bitcoin has upgraded its network, what do you think the price of Bitcoin will be then?\u201d \ud83d\ude80 https://x.com/watch",
+      "link": "https://x.com/BitcoinMagazine/status/2133344274892657079#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "NEW: \ud83c\uddfa\ud83c\uddf8 Strive CEO Matt Cole says Bitcoin is \u201con track to upgrade\u201d and sees higher BTC price mid-next next year \ud83d\udc40 \u201cThink about June 2027. If the Fed is done hiking... and Bitcoin has upgraded its network, what do you think the price of Bitcoin will be then?\u201d \ud83d\ude80 nitter.perennialte.",
+      "publishedAt": "2026-12-16T23:31:25+00:00",
+      "publishedTs": 1797463885.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "JUST IN: Bitcoin is now trading below its 200-week moving average by the largest margin in history, according to Barchart. \ud83d\udc40 HODL! \u270a",
+      "link": "https://x.com/BitcoinMagazine/status/2133324902761468106#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-16T22:14:26+00:00",
+      "publishedTs": 1797459266.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Take literally 2 minutes out of your day to do this survey. Then send it to other Bitcoiners you know. Gaining consensus is all about understanding where we all stand as a community. That means hearing from everyone. https://bitcoinmagazine.com/quantum-and-ai-survey",
+      "link": "https://x.com/isaiahdaustin/status/2133311859822669839#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "Take literally 2 minutes out of your day to do this survey. Then send it to other Bitcoiners you know. Gaining consensus is all about understanding where we all stand as a community. That means hearing from everyone. bitcoinmagazine.com/quantum-\u2026",
+      "publishedAt": "2026-12-16T21:22:37+00:00",
+      "publishedTs": 1797456157.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "I joined @LizClaman on @FoxBusiness to discuss Bitcoin PQAI, why Bitcoin is more secure than software and services, and 4-year cycles and $MSTR recoveries. Timestamps: - Buying $BTC when fear puts it on sale - Quantum concerns and Bitcoin's proposed Q1 2027 security upgrades - Bi",
       "link": "https://x.com/phongle/status/2133311674698330186#m",
       "source": "@saylor",
@@ -68,6 +133,97 @@
       "isRetweet": true
     },
     {
+      "title": "If a crytoanalytic dashboard actually reduced Bitcoin's security from 128 bits to 85, could we migrate in time? I clanked up an interactive dashboard to reason about this. Plug in your own assumptions and share your results https://bitcoinmigration.pages.dev/",
+      "link": "https://x.com/nic_carter/status/2133308074043875506#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "If a crytoanalytic dashboard actually reduced Bitcoin's security from 128 bits to 85, could we migrate in time? I clanked up an interactive dashboard to reason about this. Plug in your own assumptions and share your results bitcoinmigration.pages.dev/ Link How long does Bitcoin h",
+      "publishedAt": "2026-12-16T21:07:34+00:00",
+      "publishedTs": 1797455254.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "NEW: \ud83c\uddfa\ud83c\uddf8 Robinhood is seeking a national trust bank charter from the OCC \ud83d\udc40 This would provide federally regulated custody and fiduciary services for Bitcoin and crypto assets.",
+      "link": "https://x.com/BitcoinMagazine/status/2133307275590992163#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-16T21:04:24+00:00",
+      "publishedTs": 1797455064.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "BMTV analyst @realseanhagan on this morning's retail sales and what they mean for the Fed: \"Underneath a quiet headline, the American consumer is still really spending.\" \"You put that next to yesterday's hot core producer prices, and the Fed has very little reason based on the da",
+      "link": "https://x.com/watchbmtv/status/2133296238627824035#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "BMTV analyst @realseanhagan on this morning's retail sales and what they mean for the Fed: \"Underneath a quiet headline, the American consumer is still really spending.\" \"You put that next to yesterday's hot core producer prices, and the Fed has very little reason based on the da",
+      "publishedAt": "2026-12-16T20:20:32+00:00",
+      "publishedTs": 1797452432.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "Major reported hacks this month: US government: 68 Companies: 10 Foreign governments: 6 BTC: 0 Bitcoin is the high ground \u270a",
+      "link": "https://x.com/BitcoinMagazine/status/2133288694442275064#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-16T19:50:33+00:00",
+      "publishedTs": 1797450633.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "ANNOUNCING: The Bitcoin Quantum & AI Survey Bitcoin is working through its biggest technical question since the block size wars. SHRINCS, coin freezes, AI-discovered bugs, a sunset on legacy signatures. A handful of large accounts are setting the terms of this debate. The rest of",
+      "link": "https://x.com/watchbmtv/status/2133267080782770248#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "ANNOUNCING: The Bitcoin Quantum & AI Survey Bitcoin is working through its biggest technical question since the block size wars. SHRINCS, coin freezes, AI-discovered bugs, a sunset on legacy signatures. A handful of large accounts are setting the terms of this debate. The rest of",
+      "publishedAt": "2026-12-16T18:24:40+00:00",
+      "publishedTs": 1797445480.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "12 Days of Casa, day 5: Ledger over Bluetooth. If your @Ledger has Bluetooth, it can now sign for your Casa multisig vault from your phone, with no laptop or cable. Here's what you need to know when signing Bluetooth transactions with your Ledger: 1. Your private keys stay on the",
+      "link": "https://x.com/CasaHODL/status/2133266684018643294#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "12 Days of Casa, day 5: Ledger over Bluetooth. If your @Ledger has Bluetooth, it can now sign for your Casa multisig vault from your phone, with no laptop or cable. Here's what you need to know when signing Bluetooth transactions with your Ledger: 1. Your private keys stay on the",
+      "publishedAt": "2026-12-16T18:23:06+00:00",
+      "publishedTs": 1797445386.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "BREAKING: We\u2019re launching the Bitcoin Quantum & AI Survey to map where the community actually stands \ud83d\udc40 Should we move faster? Freeze vulnerable coins? Which is the bigger threat, AI or quantum? Consensus starts with knowing where we stand. Take the 2-minute survey below \ud83d\udc47",
+      "link": "https://x.com/BitcoinMagazine/status/2133265927667859757#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "BREAKING: We\u2019re launching the Bitcoin Quantum &amp; AI Survey to map where the community actually stands \ud83d\udc40 Should we move faster? Freeze vulnerable coins? Which is the bigger threat, AI or quantum? Consensus starts with knowing where we stand. Take the 2-minute survey below \ud83d\udc47 Vid",
+      "publishedAt": "2026-12-16T18:20:05+00:00",
+      "publishedTs": 1797445205.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "I am a very big believer in open-source technology. Bitcoin is one of the most successful open-source projects of all time and now @cfosilvia is built on open-source models to bring superior insights and experience to investors. Do not bet against open-source.",
       "link": "https://x.com/APompliano/status/2133264600254890409#m",
       "source": "@APompliano",
@@ -76,6 +232,58 @@
       "summary": "",
       "publishedAt": "2026-12-16T18:14:49+00:00",
       "publishedTs": 1797444889.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Money without borders. Stories without borders. The Global Issue is here. Meet the people and communities building with Bitcoin around the world. \ud83c\udf0d Explore the latest issue of Bitcoin Magazine today. https://store.bitcoinmagazine.com/",
+      "link": "https://x.com/thebtcmag/status/2133262125028229274#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "Money without borders. Stories without borders. The Global Issue is here. Meet the people and communities building with Bitcoin around the world. \ud83c\udf0d Explore the latest issue of Bitcoin Magazine today. store.bitcoinmagazine.com/ Video",
+      "publishedAt": "2026-12-16T18:04:59+00:00",
+      "publishedTs": 1797444299.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "\ud83d\udea8 #BITCOIN IS ON SALE, AND SO ARE BITCOIN 2027 TICKETS \ud83c\udf81 \ud83c\udf9f\ufe0f GRAB YOUR GA PASS FOR $199 OR JUST $99 WHEN YOU PAY IN BTC \ud83d\udc40 SEE YOU IN NASHVILLE \ud83c\udfb8",
+      "link": "https://x.com/TheBitcoinConf/status/2133261704066920594#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-16T18:03:18+00:00",
+      "publishedTs": 1797444198.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "\ud83c\udfa7 New Podcast! Bloomberg\u2019s James Seyffart on the Year\u2019s Wildest ETF Stories From headline-making launches to the year\u2019s most surprising filings, @JSeyff recaps the wildest stories in ETFs. He also takes a closer look at the state of crypto ETFs and what to expect in 2027. https:/",
+      "link": "https://x.com/ETFPrime/status/2133256774715064749#m",
+      "source": "@JSeyff",
+      "authorName": "James Seyff",
+      "authorRole": "Bloomberg \u00b7 ETF research",
+      "summary": "\ud83c\udfa7 New Podcast! Bloomberg\u2019s James Seyffart on the Year\u2019s Wildest ETF Stories From headline-making launches to the year\u2019s most surprising filings, @JSeyff recaps the wildest stories in ETFs. He also takes a closer look at the state of crypto ETFs and what to expect in 2027. etfprim",
+      "publishedAt": "2026-12-16T17:43:43+00:00",
+      "publishedTs": 1797443023.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Coinbase has launched tokens tracking eleven BlackRock iShares ETFs, including its IBIT Bitcoin fund. \ud83d\udc40 This comes as they move Bitcoin into cold storage addresses that have single-use keys, reducing exposure to future quantum and cryptographic attacks.",
+      "link": "https://x.com/BitcoinMagazine/status/2133250406129995981#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Coinbase has launched tokens tracking eleven BlackRock iShares ETFs, including its IBIT Bitcoin fund. \ud83d\udc40 This comes as they move Bitcoin into cold storage addresses that have single-use keys, reducing exposure to future quantum and cryptographic attacks. Video",
+      "publishedAt": "2026-12-16T17:18:25+00:00",
+      "publishedTs": 1797441505.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -92,6 +300,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "Strive CEO Matt Cole on where Bitcoin could be in June 2027: \"Think about June 2027. If the Fed is done hiking then, and Bitcoin has upgraded its network, what do you think the price of Bitcoin will be then?\" \"My view is it's gonna be higher.\"",
+      "link": "https://x.com/watchbmtv/status/2133247329041862754#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "Strive CEO Matt Cole on where Bitcoin could be in June 2027: \"Think about June 2027. If the Fed is done hiking then, and Bitcoin has upgraded its network, what do you think the price of Bitcoin will be then?\" \"My view is it's gonna be higher.\" Video",
+      "publishedAt": "2026-12-16T17:06:11+00:00",
+      "publishedTs": 1797440771.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "Our $4.5B in USD Assets covers over 41 months of preferred dividends and debt interest. $MSTR $STRC",
@@ -133,6 +354,32 @@
       "isRetweet": false
     },
     {
+      "title": "JUST IN: \ud83c\uddf3\ud83c\uddf1 Dutch Senate passes a tax on unrealized gains for Bitcoin held in personal wallets, starting in 2029 \ud83d\udc40 Stocks, bonds, and real estate will only be taxed when gains are realized. Bitcoin is being singled out.",
+      "link": "https://x.com/BitcoinMagazine/status/2133231895198765444#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-16T16:04:52+00:00",
+      "publishedTs": 1797437092.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Galaxy's Alex Thorn (@intangiblecoins) on how fast Bitcoin can upgrade: \"Over the coming weeks, months, and quarters, you're going to find that major public blockchains like Bitcoin upgrade faster than you'd thought.\" \"They're battle tested in the open. You can see their level of",
+      "link": "https://x.com/watchbmtv/status/2133228603802284402#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "Galaxy's Alex Thorn ( @intangiblecoins ) on how fast Bitcoin can upgrade: \"Over the coming weeks, months, and quarters, you're going to find that major public blockchains like Bitcoin upgrade faster than you'd thought.\" \"They're battle tested in the open. You can see their level ",
+      "publishedAt": "2026-12-16T15:51:47+00:00",
+      "publishedTs": 1797436307.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "Me thinking about someone logging into Coinbase and buying a tokenized version of $IBIT which stores the bitcoin on Coinbase.",
       "link": "https://x.com/EricBalchunas/status/2133227459600408729#m",
       "source": "@ericbalchunas",
@@ -141,6 +388,19 @@
       "summary": "Me thinking about someone logging into Coinbase and buying a tokenized version of $IBIT which stores the bitcoin on Coinbase. Frank Chaparro (@fintechfrank) Big. Coinbase is bringing 11 BlackRock iShares ETFs onchain, including its flagship S&P 500, bitcoin, semiconductor and gol",
       "publishedAt": "2026-12-16T15:47:14+00:00",
       "publishedTs": 1797436034.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Frustrating pattern I keep seeing with mass account compromises: 1. Service gets exploited & sends out a ton of login notice emails. 2. Due to the sudden volume spike or to confused users reporting spam, most notices miss the inbox. 3. Compromised users don't realize what happene",
+      "link": "https://x.com/lopp/status/2133215503233462732#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "Frustrating pattern I keep seeing with mass account compromises: 1. Service gets exploited & sends out a ton of login notice emails. 2. Due to the sudden volume spike or to confused users reporting spam, most notices miss the inbox. 3. Compromised users don't realize what happene",
+      "publishedAt": "2026-12-16T14:59:43+00:00",
+      "publishedTs": 1797433183.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -276,19 +536,6 @@
       "isRetweet": false
     },
     {
-      "title": "MetaPlanet deposited another 8,410 $BTC($379M) into #CoinbasePrime over the past 18 hours. https://arkm.com/explorer/address/3ADQiouk9hBzg6b92K63UU3bWx7vSjz2LW",
-      "link": "https://x.com/lookonchain/status/2133006255308636617#m",
-      "source": "@lookonchain",
-      "authorName": "Lookonchain",
-      "authorRole": "On-chain intelligence",
-      "summary": "MetaPlanet deposited another 8,410 $BTC ($379M) into #CoinbasePrime over the past 18 hours. arkm.com/explorer/address/3A\u2026",
-      "publishedAt": "2026-12-16T01:08:15+00:00",
-      "publishedTs": 1797383295.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "Stretch Dividend Rate maintained at 12.00% for January 2027. $STRC",
       "link": "https://x.com/Strategy/status/2133004191211876357#m",
       "source": "@saylor",
@@ -300,6 +547,45 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": true
+    },
+    {
+      "title": "There's a fresh round of FUD that elliptic curve cryptography is broken. Reminder that panic selling your bitcoin tends to age quite poorly!",
+      "link": "https://x.com/lopp/status/2133003217114173462#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-16T00:56:10+00:00",
+      "publishedTs": 1797382570.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Update your threat models...",
+      "link": "https://x.com/lopp/status/2132983975195107458#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "Update your threat models... thijs (@thijs) 6.3 astra can reconstruct shredded documents given just an overhead scan of the shreds. i shredded four documents with a cross cut (secure) shredder. they were recovered perfectly in just 20 minutes. it had no prior context on the docum",
+      "publishedAt": "2026-12-15T23:39:43+00:00",
+      "publishedTs": 1797377983.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "NEW: Governments in 24 states have been hacked, as well as 532 servers in 56 countries, while Bitcoin remains safe. BMTV Analyst Sean Hagan says \"This might just be the most asymmetric moment in this asset's history, and the narrative has it just totally backwards.\" \ud83d\udc4f",
+      "link": "https://x.com/BitcoinMagazine/status/2132969572064235768#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "NEW: Governments in 24 states have been hacked, as well as 532 servers in 56 countries, while Bitcoin remains safe. BMTV Analyst Sean Hagan says \"This might just be the most asymmetric moment in this asset's history, and the narrative has it just totally backwards.\" \ud83d\udc4f Video",
+      "publishedAt": "2026-12-15T22:42:29+00:00",
+      "publishedTs": 1797374549.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
     },
     {
       "title": "Through active capital management, we have lowered our BTC Floor by 36% since May 2026. $MSTR $STRC",
@@ -354,6 +640,19 @@
       "isRetweet": true
     },
     {
+      "title": "12 Days of Casa, day 4: @FoundationHQ Passport Prime. You can now use your Passport Prime in a Casa multisig vault and sign via air-gapped QR code from your phone, with a plan for a lost device and for who inherits your bitcoin. Here\u2019s what you can do with it: 1. Plan for a lost ",
+      "link": "https://x.com/CasaHODL/status/2132915960583786827#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "12 Days of Casa, day 4: @FoundationHQ Passport Prime. You can now use your Passport Prime in a Casa multisig vault and sign via air-gapped QR code from your phone, with a plan for a lost device and for who inherits your bitcoin. Here\u2019s what you can do with it: 1. Plan for a lost ",
+      "publishedAt": "2026-12-15T19:09:27+00:00",
+      "publishedTs": 1797361767.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "Pizza for every skeptic. https://t.co/FpNVOfaQ4k",
       "link": "https://x.com/saylor/status/2132908607687872788#m",
       "source": "@saylor",
@@ -362,6 +661,45 @@
       "summary": "Pizza for every skeptic. https://nitter.perennialte.ch/t.co/FpNVOfaQ4k Video",
       "publishedAt": "2026-12-15T18:40:14+00:00",
       "publishedTs": 1797360014.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "ETFs are quickly moving onchain\u2026 SEC just issued first-of-its kind no-action letter, allowing WisdomTree to offer tokenized shares of an ETF. Importantly, this is an issuer-sponsored tokenization model, whereby tokens confer the same rights as offchain shares. Huge development an",
+      "link": "https://x.com/NateGeraci/status/2132900504472551497#m",
+      "source": "@JSeyff",
+      "authorName": "James Seyff",
+      "authorRole": "Bloomberg \u00b7 ETF research",
+      "summary": "ETFs are quickly moving onchain\u2026 SEC just issued first-of-its kind no-action letter, allowing WisdomTree to offer tokenized shares of an ETF. Importantly, this is an issuer-sponsored tokenization model, whereby tokens confer the same rights as offchain shares. Huge development an",
+      "publishedAt": "2026-12-15T18:08:02+00:00",
+      "publishedTs": 1797358082.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "SHRINCS was assigned BIP 363",
+      "link": "https://x.com/n1ckler/status/2132872479915782480#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-15T16:16:40+00:00",
+      "publishedTs": 1797351400.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "Something funky is going on with Microsoft accounts. Multiple colleagues had MS accounts created for their work email, control of that email wasn't verified, then the MS account was used to OAuth into other third party accounts. Feels similar to the Dropbox / Lenovo ID breach.",
+      "link": "https://x.com/lopp/status/2132864101445505486#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-15T15:43:23+00:00",
+      "publishedTs": 1797349403.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -378,32 +716,6 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": true
-    },
-    {
-      "title": "A #BitcoinOG wallet (1KVyYV) moved all 1,000 $BTC ($45.67M) after over 15 years of dormancy. When this OG received the 1,000 $BTC 15 years ago, #Bitcoin was trading at just $26. That's a 1,733x return! https://arkm.com/explorer/address/1KVyYVs7qbzuZt4s6M1hKRwtQZm2QQZLiA",
-      "link": "https://x.com/lookonchain/status/2132844008246566941#m",
-      "source": "@lookonchain",
-      "authorName": "Lookonchain",
-      "authorRole": "On-chain intelligence",
-      "summary": "A #BitcoinOG wallet (1KVyYV) moved all 1,000 $BTC ($45.67M) after over 15 years of dormancy. When this OG received the 1,000 $BTC 15 years ago, #Bitcoin was trading at just $26. That's a 1,733x return! arkm.com/explorer/address/1K\u2026",
-      "publishedAt": "2026-12-15T14:23:32+00:00",
-      "publishedTs": 1797344612.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "Dec 15 Update: #Bitcoin ETFs: 1D NetFlow: -3,481 $BTC(-$159.55M)\ud83d\udd34 7D NetFlow: +3,795 $BTC(+$173.93M)\ud83d\udfe2 #Ethereum ETFs: 1D NetFlow: -2,078 $ETH(-$2.91M)\ud83d\udd34 7D NetFlow: +13,041 $ETH(+$18.27M)\ud83d\udfe2",
-      "link": "https://x.com/lookonchain/status/2132830923284676613#m",
-      "source": "@lookonchain",
-      "authorName": "Lookonchain",
-      "authorRole": "On-chain intelligence",
-      "summary": "Dec 15 Update: #Bitcoin ETFs: 1D NetFlow: -3,481 $BTC (-$159.55M)\ud83d\udd34 7D NetFlow: +3,795 $BTC (+$173.93M)\ud83d\udfe2 #Ethereum ETFs: 1D NetFlow: -2,078 $ETH (-$2.91M)\ud83d\udd34 7D NetFlow: +13,041 $ETH (+$18.27M)\ud83d\udfe2",
-      "publishedAt": "2026-12-15T13:31:32+00:00",
-      "publishedTs": 1797341492.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
     },
     {
       "title": "Bitcoin is on sale.",
@@ -469,6 +781,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "12 Days of Casa, day 3: Guardian Mode. A common social engineering attack playbook: pull your details from a data leak, pose as someone you trust, then manufacture urgency. By the time the attack lands, moving your bitcoin feels like protecting it. Guardian Mode adds one last che",
+      "link": "https://x.com/CasaHODL/status/2132588425484349542#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "12 Days of Casa, day 3: Guardian Mode. A common social engineering attack playbook: pull your details from a data leak, pose as someone you trust, then manufacture urgency. By the time the attack lands, moving your bitcoin feels like protecting it. Guardian Mode adds one last che",
+      "publishedAt": "2026-12-14T21:27:56+00:00",
+      "publishedTs": 1797283676.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Neuroscientist and developer best known as the primary creator of the RGB smart contracts protocol, publishes new quantum-secure Bitcoin code. The soft fork would raise elliptic-curve security from 128 bits to 224 bits with no deadline to update or freeze of old coins.",
@@ -549,6 +874,19 @@
       "isRetweet": true
     },
     {
+      "title": "Even if you decide to quit using X, you should never delete your account because that opens the door for an impersonator to take control of it for malicious purposes.",
+      "link": "https://x.com/lopp/status/2132462358723240102#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "Even if you decide to quit using X, you should never delete your account because that opens the door for an impersonator to take control of it for malicious purposes. Mike Schmidt (@bitschmidty) Adding: PSA: @josibake is a (new) imposter account. Bitcoin developer Josie does *not",
+      "publishedAt": "2026-12-14T13:07:00+00:00",
+      "publishedTs": 1797253620.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "Strategy has acquired 500 $BTC and repurchased $307M of $STRC. We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR https://www.strategy.com/press/strategy-acquires-500-btc-repurchases-307-million",
       "link": "https://x.com/saylor/status/2132461467370676389#m",
       "source": "@saylor",
@@ -586,6 +924,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "12 Days of Casa, day 2: rehearse your multisig. Your first time managing multiple keys can be stressful when it's your own bitcoin. Casa's free plan now includes a practice 2-of-3 vault with testnet bitcoin. Here's what you can rehearse before you use real bitcoin: 1. Run a test ",
+      "link": "https://x.com/CasaHODL/status/2132158618896343476#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "12 Days of Casa, day 2: rehearse your multisig. Your first time managing multiple keys can be stressful when it's your own bitcoin. Casa's free plan now includes a practice 2-of-3 vault with testnet bitcoin. Here's what you can rehearse before you use real bitcoin: 1. Run a test ",
+      "publishedAt": "2026-12-13T17:00:02+00:00",
+      "publishedTs": 1797181202.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "Deep reserves create durable credit. $STRC stays covered through a 74% $BTC decline from here. $MSTR",
@@ -666,17 +1017,43 @@
       "isRetweet": true
     },
     {
-      "title": "Bitcoin\u2019s elliptic curve cryptography is secure. Continued security is the rational expectation: a break would take an extraordinary leap in capability. The legacy of the Quantum Panic will be new cryptographic options, better security practices, and a stronger Bitcoin network.",
-      "link": "https://x.com/saylor/status/2131785263076483517#m",
-      "source": "@saylor",
-      "authorName": "Michael Saylor",
-      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "title": "12 Days of Casa, day 1: key labels A resilient multi-vendor multisig spreads its keys across different locations. Now you can name each key in your Casa vault, so you can keep tabs on which key is where. But a name can give away more than you think. A few rules for naming them: 1",
+      "link": "https://x.com/CasaHODL/status/2131813049812283589#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "12 Days of Casa, day 1: key labels A resilient multi-vendor multisig spreads its keys across different locations. Now you can name each key in your Casa vault, so you can keep tabs on which key is where. But a name can give away more than you think. A few rules for naming them: 1",
+      "publishedAt": "2026-12-12T18:06:52+00:00",
+      "publishedTs": 1797098812.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "If the most entertaining outcome is the most likely then I expect Bitcoin will break its longest streak without a consensus change by rolling out hardened cryptography, nothing bad happens, and we eventually discover that ECC is still safe for the foreseeable future.",
+      "link": "https://x.com/lopp/status/2131773942897447208#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
       "summary": "",
-      "publishedAt": "2026-12-12T16:16:28+00:00",
-      "publishedTs": 1797092188.0,
+      "publishedAt": "2026-12-12T15:31:29+00:00",
+      "publishedTs": 1797089489.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "What if it isn't a quantum computer that breaks Bitcoin's signatures? Jameson Lopp explains why he takes the possibility of an AI-assisted breakthrough in maths seriously, and why he thinks Bitcoin should prepare for both. Full episode in the reply.",
+      "link": "https://x.com/MachineMoneyUK/status/2131724942211223566#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "What if it isn't a quantum computer that breaks Bitcoin's signatures? Jameson Lopp explains why he takes the possibility of an AI-assisted breakthrough in maths seriously, and why he thinks Bitcoin should prepare for both. Full episode in the reply. Video",
+      "publishedAt": "2026-12-12T12:16:46+00:00",
+      "publishedTs": 1797077806.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "\u201cBuy Bitcoin\u201d commercials by Jack Dorsey\u2019s company are being aired across the United States https://t.co/c0Ou15KVtl",
@@ -705,6 +1082,19 @@
       "isRetweet": false
     },
     {
+      "title": "Starting tomorrow, 12 Days of Casa: One launch a day through Dec 23 that gives you more hardware wallets to sign with, more places to sign from, and more ways to secure your bitcoin for the long term.",
+      "link": "https://x.com/CasaHODL/status/2131521393087119833#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-11T22:47:56+00:00",
+      "publishedTs": 1797029276.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "My monetary religion is qty > px. Fed restarted money printing aka RMP today with $10bn purchases. I doubled our directional risk: UNI - tokenisation exec venue HYPE - worlds global exchange ENA - BTC basis growth ZEC - high beta BTC Ho ho ho, mother fuckers",
       "link": "https://x.com/CryptoHayes/status/2131496209579958696#m",
       "source": "@CryptoHayes",
@@ -731,6 +1121,19 @@
       "isRetweet": false
     },
     {
+      "title": "If you attack the motivations or character of the person making an argument rather than the argument itself, you have already lost.",
+      "link": "https://x.com/lopp/status/2131419593667191264#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-11T16:03:25+00:00",
+      "publishedTs": 1797005005.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: The first quantum resistant multi-signature Bitcoin transaction has been sent.",
       "link": "https://x.com/DocumentingBTC/status/2131408545891639517#m",
       "source": "@DocumentingBTC",
@@ -744,6 +1147,19 @@
       "isRetweet": false
     },
     {
+      "title": "2 months to flatten the elliptic curve. \ud83e\udee0",
+      "link": "https://x.com/lopp/status/2131376859753390477#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-11T13:13:37+00:00",
+      "publishedTs": 1796994817.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "The CRAZY reason AI might not hack Bitcoin",
       "link": "https://x.com/DocumentingBTC/status/2131358190218715505#m",
       "source": "@DocumentingBTC",
@@ -752,6 +1168,19 @@
       "summary": "The CRAZY reason AI might not hack Bitcoin Video",
       "publishedAt": "2026-12-11T11:59:25+00:00",
       "publishedTs": 1796990365.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "No action is required by @CasaHODL users who have a Ledger device in their quorum.",
+      "link": "https://x.com/lopp/status/2131207051296514305#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "No action is required by @CasaHODL users who have a Ledger device in their quorum. Robert Clarke (@robertjfclarke) \ud83d\udea8 Urgent security warning for Ledger users storing Bitcoin in a taproot (bc1p\u2026) address. You should immediately: 1\ufe0f\u20e3 Update your Ledger: firmware and the Bitcoin app",
+      "publishedAt": "2026-12-11T01:58:51+00:00",
+      "publishedTs": 1796954331.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -778,6 +1207,45 @@
       "summary": "",
       "publishedAt": "2026-12-10T17:14:37+00:00",
       "publishedTs": 1796922877.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "In a low information environment, Bitcoin should switch to...",
+      "link": "https://x.com/lopp/status/2131016331340177508#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "In a low information environment, Bitcoin should switch to... Poll 18% \u2014 NSA Driven Development 5% \u2014 NYT Driven Development 67% \u2014 Clavicular Driven Dev 9% \u2014 Cloudflare Driven Dev 429 votes \u2022 Final results",
+      "publishedAt": "2026-12-10T13:21:00+00:00",
+      "publishedTs": 1796908860.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "The authoritarians are going to try to ban advanced math again. In the 1990s they called it munitions export controls on cryptography. In the 2020s they'll call it AI Safety.",
+      "link": "https://x.com/lopp/status/2129969432764285432#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-07T16:01:00+00:00",
+      "publishedTs": 1796659260.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "serious and potentially ignorant question, what's to stop google from building their own muse/dot personal agent product and rate limit/degrade/throttle OAI/Meta's connection to gmail/calendar etc? would that not be an instant killshot?",
+      "link": "https://x.com/nic_carter/status/2127787861583802694#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "",
+      "publishedAt": "2026-12-01T15:32:13+00:00",
+      "publishedTs": 1796139133.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
