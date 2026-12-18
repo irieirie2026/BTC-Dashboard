@@ -1,7 +1,46 @@
 {
-  "fetchedAt": "2026-12-17T21:47:34Z",
+  "fetchedAt": "2026-12-18T01:12:39Z",
   "source": "nitter.perennialte.ch",
   "tweets": [
+    {
+      "title": "Today is the 123rd anniversary of the Wright brothers\u2019 historic flight at Kitty Hawk. Today also marks the inaugural flight of @flyardent\u2019s first full scale prototype, Pigeon One.",
+      "link": "https://x.com/KipMock/status/2133699666659406196#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "Today is the 123rd anniversary of the Wright brothers\u2019 historic flight at Kitty Hawk. Today also marks the inaugural flight of @flyardent \u2019s first full scale prototype, Pigeon One. Video",
+      "publishedAt": "2026-12-17T23:03:37+00:00",
+      "publishedTs": 1797548617.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Bitcoin developers release new plan called Waystone to quantum-proof the network. By using a larger mathematical elliptical curve (P-521 / secp521r1), they dropped the controversial \u201ctripwire\u201d feature after people pushed back, making the upgrade easier to adopt.",
+      "link": "https://x.com/DocumentingBTC/status/2133696111059534043#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "",
+      "publishedAt": "2026-12-17T22:49:29+00:00",
+      "publishedTs": 1797547769.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "JUST IN: Bitcoin developers just released new joint proposal for upgrading Bitcoin\u2019s cryptography called Waystone. \ud83d\udc40 \"The most important change is the removal of Tripwire and expected disabling.\"",
+      "link": "https://x.com/BitcoinMagazine/status/2133691675704967644#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-17T22:31:52+00:00",
+      "publishedTs": 1797546712.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
     {
       "title": "JUST IN: \ud83c\udde7\ud83c\uddf7 Brazil's largest crypto exchange Mercado Bitcoin reopens withdrawals after experiencing a ~$40 million hack six weeks ago. \ud83d\udc4f",
       "link": "https://x.com/BitcoinMagazine/status/2133677094198505576#m",
@@ -133,6 +172,45 @@
       "isRetweet": true
     },
     {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Price of Bitcoin officially enters its longest \u2018bear market\u2019 in 17 years of trading history.",
+      "link": "https://x.com/DocumentingBTC/status/2133618427235365077#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:40:48+00:00",
+      "publishedTs": 1797529248.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "You may not understand most of what he says, that\u2019s okay, but bookmark and watch Andrew Poelstra\u2019s new interview. Andrew is a developer working on quantum-proofing Bitcoin and is one of the longest-standing and most influential cryptographers in Bitcoin. https://t.co/tcExGIrbmE",
+      "link": "https://x.com/DocumentingBTC/status/2133616838932038030#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "You may not understand most of what he says, that\u2019s okay, but bookmark and watch Andrew Poelstra\u2019s new interview. Andrew is a developer working on quantum-proofing Bitcoin and is one of the longest-standing and most influential cryptographers in Bitcoin. https://nitter.perennialt",
+      "publishedAt": "2026-12-17T17:34:29+00:00",
+      "publishedTs": 1797528869.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "This is a real ad in The Wall Street Journal today",
+      "link": "https://x.com/DocumentingBTC/status/2133615297730904159#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:28:22+00:00",
+      "publishedTs": 1797528502.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "Casa Shipmas day 6 - Trezor Safe 7 support! A ton of people have been asking for this. We needed some updates from Trezor in order to make it work. Now that those are done, Safe 7 works with Casa. Thanks to the @Trezor team for working with us on this.",
       "link": "https://x.com/Nneuman/status/2133614753327222846#m",
       "source": "@lopp",
@@ -159,6 +237,19 @@
       "isRetweet": false
     },
     {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Cryptographer Adam Back tells British TV news station that AI companies are spreading fear and uncertainty on Bitcoin for \u201ctheir own financial interests\u201d and to not worry or panic. https://t.co/TVNCzIZpPY",
+      "link": "https://x.com/DocumentingBTC/status/2133607169782067582#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Cryptographer Adam Back tells British TV news station that AI companies are spreading fear and uncertainty on Bitcoin for \u201ctheir own financial interests\u201d and to not worry or panic. https://nitter.perennialte.ch/t.co/TVNCzIZpPY Video",
+      "publishedAt": "2026-12-17T16:56:04+00:00",
+      "publishedTs": 1797526564.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": ".@SenLummis on why Bitcoiners should stay engaged in Washington: \"There's still so many people in Congress that don't understand the difference between Bitcoin and alternative coins.\" \"Bitcoiners don't need the government, but government needs Bitcoiners.\"",
       "link": "https://x.com/watchbmtv/status/2133606648677626016#m",
       "source": "@BitcoinMagazine",
@@ -170,6 +261,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": true
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Strategy CEO Phong Le says people should not be afraid of AI breaking Bitcoin. But instead, \u201cthis should raise concerns in places like the traditional software industry, which has lost a trillion dollars in value in the past 18 months.\u201d https://t.co/g8lSuApfxO",
+      "link": "https://x.com/DocumentingBTC/status/2133605748802265120#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Strategy CEO Phong Le says people should not be afraid of AI breaking Bitcoin. But instead, \u201cthis should raise concerns in places like the traditional software industry, which has lost a trillion dollars in value in the past 18 months.\u201d https://nitter.perennialte.ch/t.c",
+      "publishedAt": "2026-12-17T16:50:25+00:00",
+      "publishedTs": 1797526225.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
     },
     {
       "title": "if you get me to 800k something very exciting will happen",
@@ -193,6 +297,19 @@
       "summary": "bitHedge founder Daniel Holbrook on how quickly the quantum outlook changed: \"They were mostly saying, 'This is beyond 2030, maybe even 2040, maybe not even feasible at all.'\" \"I would say AI's progress has surprised a lot of people in accelerating timelines. It's definitely rais",
       "publishedAt": "2026-12-17T16:21:23+00:00",
       "publishedTs": 1797524483.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "NEW: The Finney Foundation for Open Technology proposed a \"Free Minds Amendment\" as a 28th Amendment to the U.S. Constitution on Bill of Rights Day. The draft opens: \"The freedoms of thought and conscience shall not be abridged.\" It would treat AI conversations as your \"papers an",
+      "link": "https://x.com/watchbmtv/status/2133591801164407197#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "NEW: The Finney Foundation for Open Technology proposed a \"Free Minds Amendment\" as a 28th Amendment to the U.S. Constitution on Bill of Rights Day. The draft opens: \"The freedoms of thought and conscience shall not be abridged.\" It would treat AI conversations as your \"papers an",
+      "publishedAt": "2026-12-17T15:55:00+00:00",
+      "publishedTs": 1797522900.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": true
@@ -237,6 +354,19 @@
       "isRetweet": true
     },
     {
+      "title": "Thousands of AI bots are ATTACKING Bitcoin",
+      "link": "https://x.com/DocumentingBTC/status/2133583956113080416#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "Thousands of AI bots are ATTACKING Bitcoin Video",
+      "publishedAt": "2026-12-17T15:23:49+00:00",
+      "publishedTs": 1797521029.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "VistaShares launching a Berkshire Select ETF (BERK) which will hold Berkshire stock plus Berkshire's top 20 holdings. Fee 0.00% fee first year, 0.49% after that.",
       "link": "https://x.com/EricBalchunas/status/2133582060971303368#m",
       "source": "@ericbalchunas",
@@ -276,6 +406,19 @@
       "isRetweet": false
     },
     {
+      "title": "There is some thick irony that xkcd helped destroy the open-ness of the internet with this comic from 2014",
+      "link": "https://x.com/politicalmath/status/2133577186032361833#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "There is some thick irony that xkcd helped destroy the open-ness of the internet with this comic from 2014 Theo Jaffee (@theojaffee) Maybe this is just because I\u2019m too young but the new xkcd didn\u2019t hit that hard for me. The old forum internet was already long gone by the time I g",
+      "publishedAt": "2026-12-17T14:56:55+00:00",
+      "publishedTs": 1797519415.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "the more Jensen affairs we discover, the more confident we should feel that Jensen did not compromise national security for just one of the women in question. each successive affair revelation should be cause for celebration",
       "link": "https://x.com/nic_carter/status/2133574608565436641#m",
       "source": "@nic_carter",
@@ -297,19 +440,6 @@
       "summary": "Bitcoiners demanding \"proof\" of an ECDLP attack from the NSA or whomever as a precondition to believing it has been weakened have extremely poor epistemics. First of all, those parties with the most skin in the game are acting in a manner consistent with an ECDLP weakening, espec",
       "publishedAt": "2026-12-17T14:33:11+00:00",
       "publishedTs": 1797517991.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "JUST IN: Binance founder CZ sold $2 billion in USD1 stablecoin \"to make investments in Bitcoin and other assets,\" Bloomberg reports \ud83d\udc40",
-      "link": "https://x.com/BitcoinMagazine/status/2133568858136940893#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "",
-      "publishedAt": "2026-12-17T14:23:50+00:00",
-      "publishedTs": 1797517430.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -458,19 +588,6 @@
       "isRetweet": false
     },
     {
-      "title": "JUST IN: Bitcoin is now trading below its 200-week moving average by the largest margin in history, according to Barchart. \ud83d\udc40 HODL! \u270a",
-      "link": "https://x.com/BitcoinMagazine/status/2133324902761468106#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "",
-      "publishedAt": "2026-12-16T22:14:26+00:00",
-      "publishedTs": 1797459266.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "I joined @LizClaman on @FoxBusiness to discuss Bitcoin PQAI, why Bitcoin is more secure than software and services, and 4-year cycles and $MSTR recoveries. Timestamps: - Buying $BTC when fear puts it on sale - Quantum concerns and Bitcoin's proposed Q1 2027 security upgrades - Bi",
       "link": "https://x.com/phongle/status/2133311674698330186#m",
       "source": "@saylor",
@@ -479,19 +596,6 @@
       "summary": "I joined @LizClaman on @FoxBusiness to discuss Bitcoin PQAI, why Bitcoin is more secure than software and services, and 4-year cycles and $MSTR recoveries. Timestamps: - Buying $BTC when fear puts it on sale - Quantum concerns and Bitcoin's proposed Q1 2027 security upgrades - Bi",
       "publishedAt": "2026-12-16T21:21:52+00:00",
       "publishedTs": 1797456112.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "BMTV analyst @realseanhagan on this morning's retail sales and what they mean for the Fed: \"Underneath a quiet headline, the American consumer is still really spending.\" \"You put that next to yesterday's hot core producer prices, and the Fed has very little reason based on the da",
-      "link": "https://x.com/watchbmtv/status/2133296238627824035#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "BMTV analyst @realseanhagan on this morning's retail sales and what they mean for the Fed: \"Underneath a quiet headline, the American consumer is still really spending.\" \"You put that next to yesterday's hot core producer prices, and the Fed has very little reason based on the da",
-      "publishedAt": "2026-12-16T20:20:32+00:00",
-      "publishedTs": 1797452432.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": true
@@ -523,19 +627,6 @@
       "isRetweet": true
     },
     {
-      "title": "Corgi is taking on big dogs with a One Basis Point large cap index ETF which launched yest, altho it tracks Bloomberg 500 not S&P 500 Index, one of the world's most powerful brands. However, SPX (arguably an active fund) is lagging B500 and other benchmarks YTD bc it doesn't have",
-      "link": "https://x.com/EricBalchunas/status/2133247729073606701#m",
-      "source": "@ericbalchunas",
-      "authorName": "Eric Balchunas",
-      "authorRole": "Bloomberg \u00b7 BTC ETF analyst",
-      "summary": "Corgi is taking on big dogs with a One Basis Point large cap index ETF which launched yest, altho it tracks Bloomberg 500 not S&P 500 Index, one of the world's most powerful brands. However, SPX (arguably an active fund) is lagging B500 and other benchmarks YTD bc it doesn't have",
-      "publishedAt": "2026-12-16T17:07:47+00:00",
-      "publishedTs": 1797440867.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "Our $4.5B in USD Assets covers over 41 months of preferred dividends and debt interest. $MSTR $STRC",
       "link": "https://x.com/Strategy/status/2133240464698445831#m",
       "source": "@saylor",
@@ -549,14 +640,14 @@
       "isRetweet": true
     },
     {
-      "title": "Active ETFs' organic flow growth was 52% this year while passive was 12% (albeit based on much bigger number). Nice look asset class breakdown for each via FFLO. For ETF nerds with Bloomberg terminals, highly recommend playing around this function, I got demo of it yest at ETF of",
-      "link": "https://x.com/EricBalchunas/status/2133235576299978914#m",
-      "source": "@ericbalchunas",
-      "authorName": "Eric Balchunas",
-      "authorRole": "Bloomberg \u00b7 BTC ETF analyst",
-      "summary": "Active ETFs' organic flow growth was 52% this year while passive was 12% (albeit based on much bigger number). Nice look asset class breakdown for each via FFLO . For ETF nerds with Bloomberg terminals, highly recommend playing around this function, I got demo of it yest at ETF o",
-      "publishedAt": "2026-12-16T16:19:29+00:00",
-      "publishedTs": 1797437969.0,
+      "title": "What price will Bitcoin miners all shut off?",
+      "link": "https://x.com/DocumentingBTC/status/2133235650988007590#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "What price will Bitcoin miners all shut off? Video",
+      "publishedAt": "2026-12-16T16:19:47+00:00",
+      "publishedTs": 1797437987.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -583,6 +674,19 @@
       "summary": "Dec 16 Update: #Bitcoin ETFs: 1D NetFlow: -8,271 $BTC (-$363.12M)\ud83d\udd34 7D NetFlow: -7,334 $BTC (-$322M)\ud83d\udd34 #Ethereum ETFs: 1D NetFlow: -16,449 $ETH (-$22.6M)\ud83d\udd34 7D NetFlow: -6,104 $ETH (-$8.39M)\ud83d\udd34",
       "publishedAt": "2026-12-16T13:48:01+00:00",
       "publishedTs": 1797428881.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "This is the most BULLISH chart for Bitcoin",
+      "link": "https://x.com/DocumentingBTC/status/2133192731992220113#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "This is the most BULLISH chart for Bitcoin Video",
+      "publishedAt": "2026-12-16T13:29:14+00:00",
+      "publishedTs": 1797427754.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -622,6 +726,19 @@
       "summary": "Strategy's wallets moved 26,967 $BTC ($1.18B) 3 hours ago. arkm.com/explorer/entity/mic\u2026",
       "publishedAt": "2026-12-16T12:43:32+00:00",
       "publishedTs": 1797425012.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "The BIGGEST challenge Bitcoin has ever faced",
+      "link": "https://x.com/DocumentingBTC/status/2133040101835919447#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "The BIGGEST challenge Bitcoin has ever faced Video",
+      "publishedAt": "2026-12-16T03:22:44+00:00",
+      "publishedTs": 1797391364.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -718,6 +835,19 @@
       "isRetweet": true
     },
     {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Historic first quantum-proof Bitcoin signature method \u2018SHRINCS\u2019 has officially been assigned Bitcoin Improvement Proposal 363",
+      "link": "https://x.com/DocumentingBTC/status/2132927782522966413#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "",
+      "publishedAt": "2026-12-15T19:56:25+00:00",
+      "publishedTs": 1797364585.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "In the first full week of 23/5 trading, $MSTR ranked #9 in overnight trading volume among US large-cap stocks and #1 relative to market cap. Among the top 10 relative to size: 6 AI, 3 Digital Assets, 1 Quantum. A good proxy for global market interest.",
       "link": "https://x.com/phongle/status/2132921641407557712#m",
       "source": "@saylor",
@@ -770,6 +900,71 @@
       "isRetweet": false
     },
     {
+      "title": "Watch these hundreds of AI swarm bots test new Bitcoin quantum proof code and checking more than 30,000 different pull requests on GitHub https://t.co/jZa017DjgT",
+      "link": "https://x.com/DocumentingBTC/status/2132823901323534608#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "Watch these hundreds of AI swarm bots test new Bitcoin quantum proof code and checking more than 30,000 different pull requests on GitHub https://nitter.perennialte.ch/t.co/jZa017DjgT Video",
+      "publishedAt": "2026-12-15T13:03:38+00:00",
+      "publishedTs": 1797339818.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Bitcoin just mined a block with more transactions than any other in over a decade, challenging the \u2018security budget needed\u2019 critics.",
+      "link": "https://x.com/DocumentingBTC/status/2132820923673657608#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Bitcoin just mined a block with more transactions than any other in over a decade, challenging the \u2018security budget needed\u2019 critics. Video",
+      "publishedAt": "2026-12-15T12:51:48+00:00",
+      "publishedTs": 1797339108.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "No one is talking about this tradeoff. Quantum proof transactions take up much more space.",
+      "link": "https://x.com/DocumentingBTC/status/2132818241932120298#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "No one is talking about this tradeoff. Quantum proof transactions take up much more space. Video",
+      "publishedAt": "2026-12-15T12:41:09+00:00",
+      "publishedTs": 1797338469.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Developer sends quantum proof Bitcoin transaction using a $5 hardware wallet https://t.co/jMOKH1HcVn",
+      "link": "https://x.com/DocumentingBTC/status/2132647151737954365#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Developer sends quantum proof Bitcoin transaction using a $5 hardware wallet https://nitter.perennialte.ch/t.co/jMOKH1HcVn Video",
+      "publishedAt": "2026-12-15T01:21:18+00:00",
+      "publishedTs": 1797297678.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Neuroscientist and developer best known as the primary creator of the RGB smart contracts protocol, publishes new quantum-secure Bitcoin code. The soft fork would raise elliptic-curve security from 128 bits to 224 bits with no deadline to update or freeze of old coins.",
+      "link": "https://x.com/DocumentingBTC/status/2132583840761757850#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "",
+      "publishedAt": "2026-12-14T21:09:43+00:00",
+      "publishedTs": 1797282583.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "Proof of conviction. https://t.co/u3BLaWsFgc",
       "link": "https://x.com/saylor/status/2132556639240888677#m",
       "source": "@saylor",
@@ -778,6 +973,19 @@
       "summary": "Proof of conviction. https://nitter.perennialte.ch/t.co/u3BLaWsFgc Video",
       "publishedAt": "2026-12-14T19:21:38+00:00",
       "publishedTs": 1797276098.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: New Satoshi statue in Vienna, Austria",
+      "link": "https://x.com/DocumentingBTC/status/2132548041001640055#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "",
+      "publishedAt": "2026-12-14T18:47:28+00:00",
+      "publishedTs": 1797274048.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -835,6 +1043,32 @@
       "isRetweet": false
     },
     {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Cryptographer David Chaum, father of digital cash and inventor of blind signatures, proposes new way to secure Bitcoin to a quantum-resistant key via a wallet-signed message and requires no protocol change. https://t.co/0L0oeMV7yM",
+      "link": "https://x.com/DocumentingBTC/status/2132279305673798021#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Cryptographer David Chaum, father of digital cash and inventor of blind signatures, proposes new way to secure Bitcoin to a quantum-resistant key via a wallet-signed message and requires no protocol change. https://nitter.perennialte.ch/t.co/0L0oeMV7yM Video",
+      "publishedAt": "2026-12-14T00:59:36+00:00",
+      "publishedTs": 1797209976.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Real swarms of AI bots testing new Bitcoin code https://t.co/buH5ugaSdv",
+      "link": "https://x.com/DocumentingBTC/status/2132198731554398676#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "Real swarms of AI bots testing new Bitcoin code https://nitter.perennialte.ch/t.co/buH5ugaSdv Video",
+      "publishedAt": "2026-12-13T19:39:26+00:00",
+      "publishedTs": 1797190766.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "Deep reserves create durable credit. $STRC stays covered through a 74% $BTC decline from here. $MSTR",
       "link": "https://x.com/Strategy/status/2132147536034959419#m",
       "source": "@saylor",
@@ -846,6 +1080,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": true
+    },
+    {
+      "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored. https://t.co/sZN72xjsgr",
+      "link": "https://x.com/DocumentingBTC/status/2132141453208064011#m",
+      "source": "@DocumentingBTC",
+      "authorName": "Documenting Bitcoin",
+      "authorRole": "BTC history & culture",
+      "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Developer inscribes an entire AI open-source large language model permanently inside the Bitcoin blockchain that can never be censored. https://nitter.perennialte.ch/t.co/sZN72xjsgr Video",
+      "publishedAt": "2026-12-13T15:51:50+00:00",
+      "publishedTs": 1797177110.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
     },
     {
       "title": "Arthur Hayes thinks Bitcoin has one more drop coming, maybe a retest of $41K, and that it sets up a great buying opportunity in the next two weeks. \"The more pain we get, the higher we go.\" My full conversation with Arthur: https://youtu.be/RSP3y3i7Ozg",
