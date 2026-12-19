@@ -1,7 +1,33 @@
 {
-  "fetchedAt": "2026-12-18T23:20:42Z",
+  "fetchedAt": "2026-12-19T03:55:02Z",
   "source": "nitter.perennialte.ch",
   "tweets": [
+    {
+      "title": "AguilaTrades(@AguilaTrades) is the new liquidation king! He's been liquidated 8 times in the past 24 hours alone, with a total of 591 $BTC ($26.46M) liquidated. His account is now down to just $21.1K. https://hyperbot.network/trader/0x1f250df59a777d61cb8bd043c12970f3afe4f925",
+      "link": "https://x.com/lookonchain/status/2134132605658529901#m",
+      "source": "@lookonchain",
+      "authorName": "Lookonchain",
+      "authorRole": "On-chain intelligence",
+      "summary": "AguilaTrades( @AguilaTrades ) is the new liquidation king! He's been liquidated 8 times in the past 24 hours alone, with a total of 591 $BTC ($26.46M) liquidated. His account is now down to just $21.1K. hyperbot.network/trader/0x1f\u2026",
+      "publishedAt": "2026-12-19T03:43:58+00:00",
+      "publishedTs": 1797651838.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "This week at Bitcoin Magazine \ud83d\udcf0 - Remixpoint - Strategy & Strive - SHRINCS - Trezor - Karaken - New BTC Mag - Dario Nakamoto - 800K+ BTC moved - U.S. hacked - Bill Gates - BMTV was nuts! - Superplanet - Coinbase 2x - Robinhood - 200-WMA - Rob Ham - Mercado - Waystone - VanEck - A",
+      "link": "https://x.com/theonlyposted/status/2134080582220980395#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "This week at Bitcoin Magazine \ud83d\udcf0 - Remixpoint - Strategy & Strive - SHRINCS - Trezor - Karaken - New BTC Mag - Dario Nakamoto - 800K+ BTC moved - U.S. hacked - Bill Gates - BMTV was nuts! - Superplanet - Coinbase 2x - Robinhood - 200-WMA - Rob Ham - Mercado - Waystone - VanEck - A",
+      "publishedAt": "2026-12-19T00:17:14+00:00",
+      "publishedTs": 1797639434.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
     {
       "title": "FACT: Your $250,000 FDIC insurance does NOT cover cyberattacks, theft, or fraud. It only kicks in if the bank goes under. Wild how Bitcoin is still the one dealing with security FUD \ud83d\udce3",
       "link": "https://x.com/BitcoinMagazine/status/2134050910083174654#m",
@@ -302,19 +328,6 @@
       "isRetweet": false
     },
     {
-      "title": "ETF issuers spent decades learning how to sell to advisers. Now they have to sell to machines. @JSeyff tells @NateGeraci LLMs and AI agents are becoming the next distribution channel for ETFs. The next frontier isn't the advisor. It's the algorithm.",
-      "link": "https://x.com/ETFPrime/status/2133925381853806685#m",
-      "source": "@JSeyff",
-      "authorName": "James Seyff",
-      "authorRole": "Bloomberg \u00b7 ETF research",
-      "summary": "ETF issuers spent decades learning how to sell to advisers. Now they have to sell to machines. @JSeyff tells @NateGeraci LLMs and AI agents are becoming the next distribution channel for ETFs. The next frontier isn't the advisor. It's the algorithm. Video",
-      "publishedAt": "2026-12-18T14:00:32+00:00",
-      "publishedTs": 1797602432.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
       "title": "This is what Bitcoin advocates get WRONG",
       "link": "https://x.com/DocumentingBTC/status/2133921735141466507#m",
       "source": "@DocumentingBTC",
@@ -380,19 +393,6 @@
       "isRetweet": false
     },
     {
-      "title": "The Magician by @mearone is available as a limited-edition print from @BMAG_HQ w/ special pricing through Bitcoin Genesis Day. Purchase link in the thread below \ud83d\udd2e\ud83d\udc47",
-      "link": "https://x.com/BMAG_HQ/status/2133715000778985575#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "The Magician by @mearone is available as a limited-edition print from @BMAG_HQ w/ special pricing through Bitcoin Genesis Day. Purchase link in the thread below \ud83d\udd2e\ud83d\udc47 MEAR ONE (@mearone) As above, so below. Through sacred geometry and cosmic fire, mathematical order emerges from raw",
-      "publishedAt": "2026-12-18T00:04:33+00:00",
-      "publishedTs": 1797552273.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
       "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Bitcoin developers release new plan called Waystone to quantum-proof the network. By using a larger mathematical elliptical curve (P-521 / secp521r1), they dropped the controversial \u201ctripwire\u201d feature after people pushed back, making the upgrade easier to adopt.",
       "link": "https://x.com/DocumentingBTC/status/2133696111059534043#m",
       "source": "@DocumentingBTC",
@@ -414,19 +414,6 @@
       "summary": "",
       "publishedAt": "2026-12-17T22:31:52+00:00",
       "publishedTs": 1797546712.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "Earlier this week i wrote about how the market is sort of policing itself with respect to leveraged ETFs. Such a massive part of the growth is solely from Tech ETFs with Semi's being a massive chunk of this. Massive growth 2020 to June 2026 and then collapsed from there.",
-      "link": "https://x.com/JSeyff/status/2133625207059320849#m",
-      "source": "@JSeyff",
-      "authorName": "James Seyff",
-      "authorRole": "Bloomberg \u00b7 ETF research",
-      "summary": "",
-      "publishedAt": "2026-12-17T18:07:44+00:00",
-      "publishedTs": 1797530864.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -588,19 +575,6 @@
       "isRetweet": true
     },
     {
-      "title": "Whales appear to be dumping $BTC! FalconX deposited 2,163 $BTC ($92.88M) into #Binance over the past 9 hours. Whale bc1qhp deposited 2,240 $BTC ($98.2M) into #Binance and https://Bullish.com over the past 24 hours. https://arkm.com/explorer/address/bc1qhpwg552rw2r5dravcwjjzkc40z5",
-      "link": "https://x.com/lookonchain/status/2133378634698412450#m",
-      "source": "@lookonchain",
-      "authorName": "Lookonchain",
-      "authorRole": "On-chain intelligence",
-      "summary": "Whales appear to be dumping $BTC ! FalconX deposited 2,163 $BTC ($92.88M) into #Binance over the past 9 hours. Whale bc1qhp deposited 2,240 $BTC ($98.2M) into #Binance and Bullish.com over the past 24 hours. arkm.com/explorer/address/bc\u2026 arkm.com/explorer/address/1L\u2026",
-      "publishedAt": "2026-12-17T01:47:57+00:00",
-      "publishedTs": 1797472077.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "I joined @LizClaman on @FoxBusiness to discuss Bitcoin PQAI, why Bitcoin is more secure than software and services, and 4-year cycles and $MSTR recoveries. Timestamps: - Buying $BTC when fear puts it on sale - Quantum concerns and Bitcoin's proposed Q1 2027 security upgrades - Bi",
       "link": "https://x.com/phongle/status/2133311674698330186#m",
       "source": "@saylor",
@@ -609,19 +583,6 @@
       "summary": "I joined @LizClaman on @FoxBusiness to discuss Bitcoin PQAI, why Bitcoin is more secure than software and services, and 4-year cycles and $MSTR recoveries. Timestamps: - Buying $BTC when fear puts it on sale - Quantum concerns and Bitcoin's proposed Q1 2027 security upgrades - Bi",
       "publishedAt": "2026-12-16T21:21:52+00:00",
       "publishedTs": 1797456112.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "Bittensor Founder: \"The irony is that actually #bitcoin is far more quantum-resistant than, is more resistant to an ECC crack than about 99% of crypto. \"The wallets on bitcoin today are shielded with rolling hashes, so bitcoin is already farther ahead then the entire industry tha",
-      "link": "https://x.com/AltcoinDaily/status/2133282485576638903#m",
-      "source": "@JSeyff",
-      "authorName": "James Seyff",
-      "authorRole": "Bloomberg \u00b7 ETF research",
-      "summary": "Bittensor Founder: \"The irony is that actually #bitcoin is far more quantum-resistant than, is more resistant to an ECC crack than about 99% of crypto. \"The wallets on bitcoin today are shielded with rolling hashes, so bitcoin is already farther ahead then the entire industry tha",
-      "publishedAt": "2026-12-16T19:25:53+00:00",
-      "publishedTs": 1797449153.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": true
@@ -648,19 +609,6 @@
       "summary": "What price will Bitcoin miners all shut off? Video",
       "publishedAt": "2026-12-16T16:19:47+00:00",
       "publishedTs": 1797437987.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "Dec 16 Update: #Bitcoin ETFs: 1D NetFlow: -8,271 $BTC(-$363.12M)\ud83d\udd34 7D NetFlow: -7,334 $BTC(-$322M)\ud83d\udd34 #Ethereum ETFs: 1D NetFlow: -16,449 $ETH(-$22.6M)\ud83d\udd34 7D NetFlow: -6,104 $ETH(-$8.39M)\ud83d\udd34",
-      "link": "https://x.com/lookonchain/status/2133197457253347588#m",
-      "source": "@lookonchain",
-      "authorName": "Lookonchain",
-      "authorRole": "On-chain intelligence",
-      "summary": "Dec 16 Update: #Bitcoin ETFs: 1D NetFlow: -8,271 $BTC (-$363.12M)\ud83d\udd34 7D NetFlow: -7,334 $BTC (-$322M)\ud83d\udd34 #Ethereum ETFs: 1D NetFlow: -16,449 $ETH (-$22.6M)\ud83d\udd34 7D NetFlow: -6,104 $ETH (-$8.39M)\ud83d\udd34",
-      "publishedAt": "2026-12-16T13:48:01+00:00",
-      "publishedTs": 1797428881.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -934,45 +882,6 @@
       "summary": "Strategy has acquired 500 $BTC and repurchased $307M of $STRC . We increased our Digital Credit Securities Repurchase Program by $1B. As of 12/13/26, we hold 853,500 BTC and $4.5B of USD Assets. $MSTR strategy.com/press/strategy-\u2026 Link Strategy Acquires 500 BTC, Repurchases $307 ",
       "publishedAt": "2026-12-14T13:03:27+00:00",
       "publishedTs": 1797253407.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "Arthur Hayes thinks Bitcoin has one more drop coming, maybe a retest of $41K, and that it sets up a great buying opportunity in the next two weeks. \"The more pain we get, the higher we go.\" My full conversation with Arthur: https://youtu.be/RSP3y3i7Ozg",
-      "link": "https://x.com/scottmelker/status/2132114845042381131#m",
-      "source": "@CryptoHayes",
-      "authorName": "Arthur Hayes",
-      "authorRole": "BitMEX co-founder \u00b7 macro",
-      "summary": "Arthur Hayes thinks Bitcoin has one more drop coming, maybe a retest of $41K, and that it sets up a great buying opportunity in the next two weeks. \"The more pain we get, the higher we go.\" My full conversation with Arthur: youtu.be/RSP3y3i7Ozg Link Bitcoin&apos;s Next DROP Sets ",
-      "publishedAt": "2026-12-13T14:06:06+00:00",
-      "publishedTs": 1797170766.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "PODCAST COMING SOON @CryptoHayes breaks down why he wants nuclear pain in equity markets and why Bitcoin is a pure liquidity story. We also dive into a possible retest of $41,000, the all-in AI trade, and what finally gives the Fed cover to print. Full episode drops tomorrow!",
-      "link": "https://x.com/scottmelker/status/2131844511567638906#m",
-      "source": "@CryptoHayes",
-      "authorName": "Arthur Hayes",
-      "authorRole": "BitMEX co-founder \u00b7 macro",
-      "summary": "PODCAST COMING SOON @CryptoHayes breaks down why he wants nuclear pain in equity markets and why Bitcoin is a pure liquidity story. We also dive into a possible retest of $41,000, the all-in AI trade, and what finally gives the Fed cover to print. Full episode drops tomorrow! Vid",
-      "publishedAt": "2026-12-12T20:11:53+00:00",
-      "publishedTs": 1797106313.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "My monetary religion is qty > px. Fed restarted money printing aka RMP today with $10bn purchases. I doubled our directional risk: UNI - tokenisation exec venue HYPE - worlds global exchange ENA - BTC basis growth ZEC - high beta BTC Ho ho ho, mother fuckers",
-      "link": "https://x.com/CryptoHayes/status/2131496209579958696#m",
-      "source": "@CryptoHayes",
-      "authorName": "Arthur Hayes",
-      "authorRole": "BitMEX co-founder \u00b7 macro",
-      "summary": "My monetary religion is qty &gt; px. Fed restarted money printing aka RMP today with $10bn purchases. I doubled our directional risk: UNI - tokenisation exec venue HYPE - worlds global exchange ENA - BTC basis growth ZEC - high beta BTC Ho ho ho, mother fuckers",
-      "publishedAt": "2026-12-11T21:07:52+00:00",
-      "publishedTs": 1797023272.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
