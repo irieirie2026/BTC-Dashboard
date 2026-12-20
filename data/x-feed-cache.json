@@ -1,7 +1,124 @@
 {
-  "fetchedAt": "2026-12-20T14:04:15Z",
+  "fetchedAt": "2026-12-20T19:02:49Z",
   "source": "nitter.perennialte.ch",
   "tweets": [
+    {
+      "title": "A $50 billion Bitcoin bounty has sat in plain sight for nearly 18 years. Unclaimed. Here's why it never will be.",
+      "link": "https://x.com/saylor/status/2134721059106763048#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "A $50 billion Bitcoin bounty has sat in plain sight for nearly 18 years. Unclaimed. Here's why it never will be. Michael Saylor (@saylor) Article Satoshi\u2019s Armor and the Elliptic Horizon On January 12, 2009, Satoshi Nakamoto sent ten bitcoin to Hal Finney. Nearly eighteen years l",
+      "publishedAt": "2026-12-20T18:42:16+00:00",
+      "publishedTs": 1797792136.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Modern problems require modern solutions.",
+      "link": "https://x.com/lopp/status/2134705979421766013#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "Modern problems require modern solutions. James Woolley (@Xtrato) I stuck a web server on the internet. When targeted by AI hacking frameworks like Artex, it entices them to authenticate via an impossible game of Tetris. They then burn through tokens trying to reach 10,000 score ",
+      "publishedAt": "2026-12-20T17:42:21+00:00",
+      "publishedTs": 1797788541.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "NEW pod w/ @get_hydrahost\u2019s Ariel Deschapelle (@NotASithLord) covering all things compute, AI & cybersecurity \ud83d\udc47 \ud83d\udd38Political economy of open weight vs frontier models \ud83d\udd38Risk modeling agentic swarms razing the iternet \ud83d\udd38Bitcoin\u2019s rise to the occasion https://youtu.be/h9JMRnkdMD4?is=_d",
+      "link": "https://x.com/DeSpencer_/status/2134704345098694966#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "NEW pod w/ @get_hydrahost \u2019s Ariel Deschapelle ( @NotASithLord ) covering all things compute, AI &amp; cybersecurity \ud83d\udc47 \ud83d\udd38Political economy of open weight vs frontier models \ud83d\udd38Risk modeling agentic swarms razing the iternet \ud83d\udd38Bitcoin\u2019s rise to the occasion youtu.be/h9JMRnkdMD4?is=_d1",
+      "publishedAt": "2026-12-20T17:35:51+00:00",
+      "publishedTs": 1797788151.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "How should Bitcoin prepare for quantum computing? Michael Saylor's take: - Optional post-quantum signatures - No forced coin transfers - No hard fork needed - Keep existing signatures valid Treat upgrades as insurance. Take the time to get them right. 66-second recap\ud83d\udc47",
+      "link": "https://x.com/AlexesNakamoto/status/2134701711105167779#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "How should Bitcoin prepare for quantum computing? Michael Saylor's take: - Optional post-quantum signatures - No forced coin transfers - No hard fork needed - Keep existing signatures valid Treat upgrades as insurance. Take the time to get them right. 66-second recap\ud83d\udc47 Video Micha",
+      "publishedAt": "2026-12-20T17:25:23+00:00",
+      "publishedTs": 1797787523.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "The real calculus a seasoned founder makes when they consider an angel check is will this person provide enough signal value to offset the annoyance of chasing them for signatures for the remainder of the company\u2019s lifetime The answer is usually no",
+      "link": "https://x.com/nic_carter/status/2134688039079133255#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "",
+      "publishedAt": "2026-12-20T16:31:03+00:00",
+      "publishedTs": 1797784263.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Sorry bud but we\u2019re not installing global communism led by the defective altruists just because you got scared",
+      "link": "https://x.com/nic_carter/status/2134677361253875744#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "Sorry bud but we\u2019re not installing global communism led by the defective altruists just because you got scared Kalshi (@Kalshi) Timoth\u00e9e Chalamet calls for \"those in power\" to put guardrails on AI, saying \"we don't all want to f***ing die\" \u2014 https://nitter.perennialte.ch/Kalshi/s",
+      "publishedAt": "2026-12-20T15:48:37+00:00",
+      "publishedTs": 1797781717.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "If you own any Bitcoin, or are considering buying some, this article is worth reading.",
+      "link": "https://x.com/Eric_BIGfund/status/2134671560787259549#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "If you own any Bitcoin, or are considering buying some, this article is worth reading. Michael Saylor (@saylor) Article Satoshi\u2019s Armor and the Elliptic Horizon On January 12, 2009, Satoshi Nakamoto sent ten bitcoin to Hal Finney. Nearly eighteen years later, anyone in the world ",
+      "publishedAt": "2026-12-20T15:25:35+00:00",
+      "publishedTs": 1797780335.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "Satoshi\u2019s Armor and the Elliptic Horizon",
+      "link": "https://x.com/saylor/status/2134667121783132490#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "Article Satoshi\u2019s Armor and the Elliptic Horizon On January 12, 2009, Satoshi Nakamoto sent ten bitcoin to Hal Finney. Nearly eighteen years later, anyone in the world can still verify the signature on that payment in a fraction of a second, and no",
+      "publishedAt": "2026-12-20T15:07:56+00:00",
+      "publishedTs": 1797779276.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "When Michael asks for an orange dot, Laura delivers. \ud83d\udfe0",
+      "link": "https://x.com/AlexesNakamoto/status/2134664265562792096#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "When Michael asks for an orange dot, Laura delivers. \ud83d\udfe0 Video Michael Saylor (@saylor) An orange dot for Christmas. \u2014 https://nitter.perennialte.ch/saylor/status/2134633377563341103#m",
+      "publishedAt": "2026-12-20T14:56:35+00:00",
+      "publishedTs": 1797778595.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
     {
       "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Public company Strive CEO hints at buying more Bitcoin. \ud83d\udc40 \"Stacking more.\" \ud83d\ude80",
       "link": "https://x.com/BitcoinMagazine/status/2134650103793135819#m",
@@ -14,6 +131,32 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "Stacking more.",
+      "link": "https://x.com/ColeMacro/status/2134643508938248591#m",
+      "source": "@saylor",
+      "authorName": "Michael Saylor",
+      "authorRole": "MicroStrategy \u00b7 BTC treasury",
+      "summary": "",
+      "publishedAt": "2026-12-20T13:34:06+00:00",
+      "publishedTs": 1797773646.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "I would rather the world be turned into molten slag than give Kamala Harris and her 80 IQ bureaucrats control over Superintelligence. Sorry Tim.",
+      "link": "https://x.com/SydSteyerhart/status/2134638392524616128#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "I would rather the world be turned into molten slag than give Kamala Harris and her 80 IQ bureaucrats control over Superintelligence. Sorry Tim. Kalshi (@Kalshi) Timoth\u00e9e Chalamet calls for \"those in power\" to put guardrails on AI, saying \"we don't all want to f***ing die\" \u2014 http",
+      "publishedAt": "2026-12-20T13:13:47+00:00",
+      "publishedTs": 1797772427.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "JUST IN: Michael Saylor hints at another Bitcoin announcement tomorrow \ud83d\udc40 \"An orange dot for Christmas.\"",
@@ -55,6 +198,19 @@
       "isRetweet": false
     },
     {
+      "title": "The AI doomer philosophical starter pack: 1. Hates free markets 2. Loves regulation 3. Far-left politics 4. No religion 5. God-complex",
+      "link": "https://x.com/aginnt/status/2134407661835989386#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "",
+      "publishedAt": "2026-12-19T21:56:56+00:00",
+      "publishedTs": 1797717416.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "JUST IN: Bitcoin developers just unveiled \"Hashstone,\" a new opt-in post-quantum soft fork proposal \ud83d\udc40 Unlike Waystone, it keeps standalone secp256k1 allowed so users keep full choice.",
       "link": "https://x.com/BitcoinMagazine/status/2134407466150478082#m",
       "source": "@BitcoinMagazine",
@@ -63,6 +219,19 @@
       "summary": "",
       "publishedAt": "2026-12-19T21:56:09+00:00",
       "publishedTs": 1797717369.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Has there ever before been an open source project with as many contributions in its first week as https://shrincs.review/? 838 individual contributors 86,000 pull requests 172,000 commits",
+      "link": "https://x.com/lopp/status/2134365749678412239#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "Has there ever before been an open source project with as many contributions in its first week as shrincs.review/ ? 838 individual contributors 86,000 pull requests 172,000 commits",
+      "publishedAt": "2026-12-19T19:10:23+00:00",
+      "publishedTs": 1797707423.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -81,6 +250,45 @@
       "isRetweet": false
     },
     {
+      "title": "6.3 Astra is the first model to pass Nic-eval: identify the Chopin nocturne from a few whistled notes",
+      "link": "https://x.com/nic_carter/status/2134333425171718372#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "",
+      "publishedAt": "2026-12-19T17:01:57+00:00",
+      "publishedTs": 1797699717.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Debates about security characteristics of the Bitcoin protocol will inevitably lead to clashes between: 1. engineers who know that all software is opinionated and \"paternalistic\" to reduce footguns and 2. users who don't like being told what to do.",
+      "link": "https://x.com/lopp/status/2134307618122502470#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-19T15:19:24+00:00",
+      "publishedTs": 1797693564.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Morning jog views: the old Nathan Trotter building on Front Street which is now condos but keeps \u201cghost signs\u201d of the metals manufacturing co set up in 1789 which still exists in rural PA today is the first and oldest metals co in US. Follow me for ETF chart and Philly fun facts.",
+      "link": "https://x.com/EricBalchunas/status/2134300249028001822#m",
+      "source": "@ericbalchunas",
+      "authorName": "Eric Balchunas",
+      "authorRole": "Bloomberg \u00b7 BTC ETF analyst",
+      "summary": "",
+      "publishedAt": "2026-12-19T14:50:07+00:00",
+      "publishedTs": 1797691807.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 U.S. spot Bitcoin ETFs saw $902.4 million in net outflows this week. Friday brought $12.6 million in net inflows, snapping a six-day outflow streak. \ud83d\udc40",
       "link": "https://x.com/BitcoinMagazine/status/2134282573190676943#m",
       "source": "@BitcoinMagazine",
@@ -89,6 +297,19 @@
       "summary": "",
       "publishedAt": "2026-12-19T13:39:53+00:00",
       "publishedTs": 1797687593.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "The AI companies are getting rich by selling Weapons of Math Destruction to all sides in the Cyber World War.",
+      "link": "https://x.com/lopp/status/2134272473772499193#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-19T12:59:45+00:00",
+      "publishedTs": 1797685185.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -198,6 +419,19 @@
       "isRetweet": false
     },
     {
+      "title": "\u201cMarketing to Machines\u201d is one of our big themes for 2027 as LLMs are going to be a growing source of info/advice for investors, so how do you get your ETFs to show up in prompt results? As writers we\u2019re thinking about it too re our notes as \u201cimpressions\u201d replace clicks. Gotta ge",
+      "link": "https://x.com/EricBalchunas/status/2134006870155079741#m",
+      "source": "@ericbalchunas",
+      "authorName": "Eric Balchunas",
+      "authorRole": "Bloomberg \u00b7 BTC ETF analyst",
+      "summary": "\u201cMarketing to Machines\u201d is one of our big themes for 2027 as LLMs are going to be a growing source of info/advice for investors, so how do you get your ETFs to show up in prompt results? As writers we\u2019re thinking about it too re our notes as \u201cimpressions\u201d replace clicks. Gotta ge",
+      "publishedAt": "2026-12-18T19:24:20+00:00",
+      "publishedTs": 1797621860.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "JUST IN: The odds of Bitcoin implementing a quantum-resistant upgrade by the end of 2027 hits an all-time high of 51% on Polymarket \ud83d\ude80 Never bet against Bitcoin devs. \ud83d\udc4f",
       "link": "https://x.com/BitcoinMagazine/status/2134006861087064166#m",
       "source": "@BitcoinMagazine",
@@ -245,6 +479,19 @@
       "summary": ". @UTXOmgmt 's @tylev on the new Bitcoin post-quantum proposal: \"It maximizes optionality for the users of the Bitcoin network, and it lets them choose which security assumptions they want to trust.\" \"SHRINCS relies critically only on SHA-256 as the single kind of cryptographic a",
       "publishedAt": "2026-12-18T18:16:34+00:00",
       "publishedTs": 1797617794.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "12 Days of Casa, day 7: Quantum Readiness Mode. Spending from a bitcoin address puts its public key on the blockchain. Coins left there, or sent there again from an exchange or another wallet, have a public key anyone can see. Why keeping coins on a spent address could matter: To",
+      "link": "https://x.com/CasaHODL/status/2133988342777987153#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "12 Days of Casa, day 7: Quantum Readiness Mode. Spending from a bitcoin address puts its public key on the blockchain. Coins left there, or sent there again from an exchange or another wallet, have a public key anyone can see. Why keeping coins on a spent address could matter: To",
+      "publishedAt": "2026-12-18T18:10:43+00:00",
+      "publishedTs": 1797617443.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": true
@@ -302,14 +549,14 @@
       "isRetweet": false
     },
     {
-      "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 U.S. Treasury Department bought back $4 billion in longer-term debt yesterday \ud83d\udc40 Buy Bitcoin \ud83d\ude80",
-      "link": "https://x.com/BitcoinMagazine/status/2133959192939528231#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
+      "title": "Merry Christmas to my Haters you make it all possible",
+      "link": "https://x.com/nic_carter/status/2133957588182290476#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
       "summary": "",
-      "publishedAt": "2026-12-18T16:14:53+00:00",
-      "publishedTs": 1797610493.0,
+      "publishedAt": "2026-12-18T16:08:30+00:00",
+      "publishedTs": 1797610110.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -326,6 +573,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": true
+    },
+    {
+      "title": "These are exciting times to be a cybersecurity professional. Much like how WWII was an exciting time to be a soldier.",
+      "link": "https://x.com/lopp/status/2133943619568423380#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-18T15:13:00+00:00",
+      "publishedTs": 1797606780.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
     },
     {
       "title": "JUST IN: 92% of Bitcoin\u2019s supply could move to post-quantum addresses in just 1 day of full blocks, according to Galaxy Research \ud83d\udc40 Five days of full blocks could cover 97.7%, assuming the largest Bitcoin outputs move first.",
@@ -349,6 +609,32 @@
       "summary": "Why the new Bitcoin Core proposal called \"Waystone\" clears the biggest consensus roadblocks ahead of the much-anticipated January drafts. Read the latest from UTXO Research below: Article The Tripwire Is Gone, and That&apos;s Bullish for Bitcoin Ten days after the first draft, Bi",
       "publishedAt": "2026-12-18T14:27:19+00:00",
       "publishedTs": 1797604039.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "After a recent rash of 20+ wrench attacks, Swedish citizens who are in the Ledger leaks just received this message:",
+      "link": "https://x.com/lopp/status/2133928016694648881#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-18T14:11:00+00:00",
+      "publishedTs": 1797603060.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "ETF issuers spent decades learning how to sell to advisers. Now they have to sell to machines. @JSeyff tells @NateGeraci LLMs and AI agents are becoming the next distribution channel for ETFs. The next frontier isn't the advisor. It's the algorithm.",
+      "link": "https://x.com/ETFPrime/status/2133925381853806685#m",
+      "source": "@JSeyff",
+      "authorName": "James Seyff",
+      "authorRole": "Bloomberg \u00b7 ETF research",
+      "summary": "ETF issuers spent decades learning how to sell to advisers. Now they have to sell to machines. @JSeyff tells @NateGeraci LLMs and AI agents are becoming the next distribution channel for ETFs. The next frontier isn't the advisor. It's the algorithm. Video",
+      "publishedAt": "2026-12-18T14:00:32+00:00",
+      "publishedTs": 1797602432.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": true
@@ -380,6 +666,19 @@
       "isRetweet": false
     },
     {
+      "title": "You can just not do things, but...",
+      "link": "https://x.com/lopp/status/2133899075439218801#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "You can just not do things, but... PauseAI UK (@PauseAI_UK) We can just not create superintelligence. This isn't inevitable. We can pause. \u2014 https://nitter.perennialte.ch/PauseAI_UK/status/2132574095208567024#m",
+      "publishedAt": "2026-12-18T12:16:00+00:00",
+      "publishedTs": 1797596160.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
       "title": "On this day in history, 13 years ago, the \u2018HODLING\u2019 meme was born. An internet forum user posted during a Bitcoin crash and misspelled the word.",
       "link": "https://x.com/DocumentingBTC/status/2133887115742327120#m",
       "source": "@DocumentingBTC",
@@ -388,6 +687,19 @@
       "summary": "",
       "publishedAt": "2026-12-18T11:28:28+00:00",
       "publishedTs": 1797593308.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "A recent survey of 1,000 IT and cyber security leaders found that half are considering quitting in response to the recent AI driven chaos. You won't get rid of me that easily.",
+      "link": "https://x.com/lopp/status/2133882850533376148#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "",
+      "publishedAt": "2026-12-18T11:11:31+00:00",
+      "publishedTs": 1797592291.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -427,6 +739,19 @@
       "summary": "",
       "publishedAt": "2026-12-17T22:49:29+00:00",
       "publishedTs": 1797547769.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "Earlier this week i wrote about how the market is sort of policing itself with respect to leveraged ETFs. Such a massive part of the growth is solely from Tech ETFs with Semi's being a massive chunk of this. Massive growth 2020 to June 2026 and then collapsed from there.",
+      "link": "https://x.com/JSeyff/status/2133625207059320849#m",
+      "source": "@JSeyff",
+      "authorName": "James Seyff",
+      "authorRole": "Bloomberg \u00b7 ETF research",
+      "summary": "",
+      "publishedAt": "2026-12-17T18:07:44+00:00",
+      "publishedTs": 1797530864.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -547,6 +872,19 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "UPDATE: 20 attacks. 60 arrests. https://omni.se/polisen-hall-tyst-om-dina-kryptovalutor-60-ran-stoppade-under-hosten/a/ezP55O",
+      "link": "https://x.com/FrankSchuil/status/2133557844196643098#m",
+      "source": "@lopp",
+      "authorName": "Jameson Lopp",
+      "authorRole": "Casa \u00b7 Bitcoin security",
+      "summary": "UPDATE: 20 attacks. 60 arrests. omni.se/polisen-hall-tyst-om\u2026 Link Polisen: H\u00e5ll tyst om dina kryptovalutor \u2013 60 r\u00e5n stoppade under h\u00f6sten Polisen uppmanar den som \u00e4ger kryptovalutor att vidta s\u00e4kerhets\u00e5tg\u00e4rder. Det inneb\u00e4r framf\u00f6r allt att h\u00e5lla tyst. omni.se FrankSchuil (@Frank",
+      "publishedAt": "2026-12-17T13:40:04+00:00",
+      "publishedTs": 1797514804.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "True North Ep. 90: How Strategy Plans To Become A $500 Billion Company Featuring @PunterJeff and @CJ_Bitcoin. Timestamps: 00:00 - Intro 06:40 - Why Strategy Is Buying Back $STRC 17:29 - Converts Vs. Preferreds 32:01 - Yield, Liquidity And Volatility 41:46 - Breeding Out The Volat",
@@ -705,32 +1043,6 @@
       "isRetweet": false
     },
     {
-      "title": "The world needs a Digital Capital network. $BTC is the winner.",
-      "link": "https://x.com/Strategy/status/2132849127033581918#m",
-      "source": "@saylor",
-      "authorName": "Michael Saylor",
-      "authorRole": "MicroStrategy \u00b7 BTC treasury",
-      "summary": "The world needs a Digital Capital network. $BTC is the winner. Video",
-      "publishedAt": "2026-12-15T14:43:52+00:00",
-      "publishedTs": 1797345832.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "Bitcoin is on sale.",
-      "link": "https://x.com/saylor/status/2132826476613419419#m",
-      "source": "@saylor",
-      "authorName": "Michael Saylor",
-      "authorRole": "MicroStrategy \u00b7 BTC treasury",
-      "summary": "",
-      "publishedAt": "2026-12-15T13:13:52+00:00",
-      "publishedTs": 1797340432.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "Watch these hundreds of AI swarm bots test new Bitcoin quantum proof code and checking more than 30,000 different pull requests on GitHub https://t.co/jZa017DjgT",
       "link": "https://x.com/DocumentingBTC/status/2132823901323534608#m",
       "source": "@DocumentingBTC",
@@ -796,19 +1108,6 @@
       "isRetweet": false
     },
     {
-      "title": "Proof of conviction. https://t.co/u3BLaWsFgc",
-      "link": "https://x.com/saylor/status/2132556639240888677#m",
-      "source": "@saylor",
-      "authorName": "Michael Saylor",
-      "authorRole": "MicroStrategy \u00b7 BTC treasury",
-      "summary": "Proof of conviction. https://nitter.perennialte.ch/t.co/u3BLaWsFgc Video",
-      "publishedAt": "2026-12-14T19:21:38+00:00",
-      "publishedTs": 1797276098.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: New Satoshi statue in Vienna, Austria",
       "link": "https://x.com/DocumentingBTC/status/2132548041001640055#m",
       "source": "@DocumentingBTC",
@@ -820,32 +1119,6 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
-    },
-    {
-      "title": "Claudia is Still Holding Bitcoin",
-      "link": "https://x.com/LaDoger/status/2132540279517266000#m",
-      "source": "@saylor",
-      "authorName": "Michael Saylor",
-      "authorRole": "MicroStrategy \u00b7 BTC treasury",
-      "summary": "Claudia is Still Holding Bitcoin Video",
-      "publishedAt": "2026-12-14T18:16:37+00:00",
-      "publishedTs": 1797272197.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "A bear market is where a credit issuer earns its credibility. My podcast conversation with @TylerCompiler on Episode 100 of the Bitcoin Treasuries Podcast. We cover the AI/quantum scare, $BTC catalysts, the Fed's policies, $STRC buybacks, de- & re-amplifying dynamics, and $MSTR b",
-      "link": "https://x.com/CJ_Bitcoin/status/2132520506792284264#m",
-      "source": "@saylor",
-      "authorName": "Michael Saylor",
-      "authorRole": "MicroStrategy \u00b7 BTC treasury",
-      "summary": "A bear market is where a credit issuer earns its credibility. My podcast conversation with @TylerCompiler on Episode 100 of the Bitcoin Treasuries Podcast. We cover the AI/quantum scare, $BTC catalysts, the Fed's policies, $STRC buybacks, de- & re-amplifying dynamics, and $MSTR b",
-      "publishedAt": "2026-12-14T16:58:03+00:00",
-      "publishedTs": 1797267483.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
     },
     {
       "title": "Kairos Open Beta is here. Your edge is how quickly you turn information into a trade. Live market data, satellite data feeds, and ultra-fast sports updates, alongside best-price execution across venues. From spotting the opportunity to trading it, all in one terminal. Trade on Ka",
@@ -1090,6 +1363,19 @@
       "summary": "4 db (@tier10k) *TRUMP PARDONS CONVICTED BINANCE FOUNDER CHANGPENG ZHAO: WSJ \u2014 https://nitter.perennialte.ch/tier10k/status/1981377393592791067#m",
       "publishedAt": "2025-10-23T15:09:54+00:00",
       "publishedTs": 1761232194.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "THREAD Talks from @bitcoin2019conf #bitcoin2019",
+      "link": "https://x.com/BitcoinArchives/status/1145010218901876737#m",
+      "source": "@BitcoinArchives",
+      "authorName": "Bitcoin Archives",
+      "authorRole": "Historical BTC content",
+      "summary": "",
+      "publishedAt": "2019-06-29T16:44:44+00:00",
+      "publishedTs": 1561826684.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
