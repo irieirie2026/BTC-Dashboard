@@ -1,7 +1,72 @@
 {
-  "fetchedAt": "2026-12-21T21:26:30Z",
+  "fetchedAt": "2026-12-22T03:00:20Z",
   "source": "nitter.perennialte.ch",
   "tweets": [
+    {
+      "title": "stories like this elucidate why there is a hard ceiling on the pace of AI diffusion. most developed nations have economies that are one third to two thirds controlled by the government, and better efficiency and better results are actually anti-goals of the system; the objective ",
+      "link": "https://x.com/nic_carter/status/2135208700990071149#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "stories like this elucidate why there is a hard ceiling on the pace of AI diffusion. most developed nations have economies that are one third to two thirds controlled by the government, and better efficiency and better results are actually anti-goals of the system; the objective ",
+      "publishedAt": "2026-12-22T02:59:59+00:00",
+      "publishedTs": 1797908399.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "i bought these potatoes and they started complaining about California's inability to build high speed rail but also insisted we pump the brakes on AI...?",
+      "link": "https://x.com/nic_carter/status/2135198955642433717#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "",
+      "publishedAt": "2026-12-22T02:21:15+00:00",
+      "publishedTs": 1797906075.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "pension-usdt.eth closed his 10,000 $ANT ($1.5M) short at $140.1, making another $248K. He has now won 5 straight trades!",
+      "link": "https://x.com/lookonchain/status/2135191970981335167#m",
+      "source": "@lookonchain",
+      "authorName": "Lookonchain",
+      "authorRole": "On-chain intelligence",
+      "summary": "pension-usdt.eth closed his 10,000 $ANT ($1.5M) short at $140.1, making another $248K. He has now won 5 straight trades! Lookonchain (@lookonchain) pension-usdt.eth is poised for another legendary winning streak! He just closed his $BTC long, making another $808K and marking his ",
+      "publishedAt": "2026-12-22T01:53:30+00:00",
+      "publishedTs": 1797904410.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "NEW: El Salvador bought another BTC for its Strategic Bitcoin Reserve today \ud83c\uddf8\ud83c\uddfb They now own 7872 BTC worth $354.2 million! \ud83d\udc4f",
+      "link": "https://x.com/BitcoinMagazine/status/2135143362898313467#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "",
+      "publishedAt": "2026-12-21T22:40:21+00:00",
+      "publishedTs": 1797892821.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "JUST IN: The Bitcoin Fear & Greed Index is now at 14, \"Extreme Fear\" \ud83d\udc40 HODL! \u270a",
+      "link": "https://x.com/BitcoinMagazine/status/2135125549823766652#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": "JUST IN: The Bitcoin Fear &amp; Greed Index is now at 14, \"Extreme Fear\" \ud83d\udc40 HODL! \u270a",
+      "publishedAt": "2026-12-21T21:29:34+00:00",
+      "publishedTs": 1797888574.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
     {
       "title": "JUST IN: More than 87% of Bitcoin in BitGo custodial wallets sit in addresses whose public keys remain unexposed on-chain, aiming for 100% in Q1 2027. CEO Mike Belshe says \u201cBitGo already has implementations of both lattice-based and hash-based post-quantum signature schemes\" \ud83d\ude80",
       "link": "https://x.com/BitcoinMagazine/status/2135106655776104525#m",
@@ -14,6 +79,32 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
+    },
+    {
+      "title": "Satoshi moving their coins would be the best buying opportunity in Bitcoin history. Instantly solved Bitcoin\u2019s #1 problem in a scary way (in the short term). Would be amazing if it happened (but almost certainly won\u2019t)",
+      "link": "https://x.com/nic_carter/status/2135093771188523473#m",
+      "source": "@nic_carter",
+      "authorName": "Nic Carter",
+      "authorRole": "Castle Island \u00b7 Bitcoin research",
+      "summary": "Satoshi moving their coins would be the best buying opportunity in Bitcoin history. Instantly solved Bitcoin\u2019s #1 problem in a scary way (in the short term). Would be amazing if it happened (but almost certainly won\u2019t) \u30d5 \u30a9 \u30ea \u30b9 (@follis_) Satoshi moving his coins after 15+ years o",
+      "publishedAt": "2026-12-21T19:23:17+00:00",
+      "publishedTs": 1797880997.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": ".@coinbase is building guardrails so AI agents can spend crypto on their own. CTO @rwitoff on where the demand is coming from: \"One of the most explosive growth areas for where transactions are occurring is with AI agents right now.\" \"We think crypto and AI agents are a really ni",
+      "link": "https://x.com/watchbmtv/status/2135090425887109417#m",
+      "source": "@BitcoinMagazine",
+      "authorName": "Bitcoin Magazine",
+      "authorRole": "Bitcoin media",
+      "summary": ". @coinbase is building guardrails so AI agents can spend crypto on their own. CTO @rwitoff on where the demand is coming from: \"One of the most explosive growth areas for where transactions are occurring is with AI agents right now.\" \"We think crypto and AI agents are a really n",
+      "publishedAt": "2026-12-21T19:10:00+00:00",
+      "publishedTs": 1797880200.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
     },
     {
       "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Stripe\u2019s Bridge National Trust Bank has received approval from the OCC to operate as a federally chartered national trust bank.",
@@ -172,32 +263,6 @@
       "isRetweet": false
     },
     {
-      "title": "ETFs took in $125b last week, that's $25b/day lol. Up to $216b for Dec, second best month on record w/ 10 days ish left = virtual lock for all time record. YTD now up to $2.15T, 43% above record set last year. Chart below shows how next level last two years' have been. Also a not",
-      "link": "https://x.com/EricBalchunas/status/2135014325471383629#m",
-      "source": "@ericbalchunas",
-      "authorName": "Eric Balchunas",
-      "authorRole": "Bloomberg \u00b7 BTC ETF analyst",
-      "summary": "ETFs took in $125b last week, that's $25b/day lol. Up to $216b for Dec, second best month on record w/ 10 days ish left = virtual lock for all time record. YTD now up to $2.15T, 43% above record set last year. Chart below shows how next level last two years' have been. Also a not",
-      "publishedAt": "2026-12-21T14:07:36+00:00",
-      "publishedTs": 1797862056.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "AI makes intelligence abundant and that means investors should seek hard assets and scarcity more than ever. I sat down with @APompliano to discuss bitcoin's sell off, quantum fears, buying hard assets like gold and land in a portfolio, open and closed source AI models, and why P",
-      "link": "https://x.com/philrosenn/status/2135012420813017226#m",
-      "source": "@APompliano",
-      "authorName": "Anthony Pompliano",
-      "authorRole": "Investor \u00b7 macro & BTC",
-      "summary": "AI makes intelligence abundant and that means investors should seek hard assets and scarcity more than ever. I sat down with @APompliano to discuss bitcoin's sell off, quantum fears, buying hard assets like gold and land in a portfolio, open and closed source AI models, and why P",
-      "publishedAt": "2026-12-21T14:00:02+00:00",
-      "publishedTs": 1797861602.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
       "title": "JUST IN: Bitwise says the quantum odds have flipped, with markets now pricing in a post-quantum Bitcoin upgrade by 2027 \ud83d\udc40 \"... this tangible progress should gradually remove the quantum risk premium that has weighed on Bitcoin since November.\" \ud83d\ude80",
       "link": "https://x.com/BitcoinMagazine/status/2135008872477962305#m",
       "source": "@BitcoinMagazine",
@@ -289,45 +354,6 @@
       "isRetweet": false
     },
     {
-      "title": "JUST IN: \ud83c\uddfa\ud83c\uddf8 Coinbase CEO Brian Armstrong says \"most crypto tokens were noise and speculation\" and puts Bitcoin first on what actually works \ud83d\udc40 \"That phase is over.\"",
-      "link": "https://x.com/BitcoinMagazine/status/2134830488917254368#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "",
-      "publishedAt": "2026-12-21T01:57:06+00:00",
-      "publishedTs": 1797818226.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "JUST IN: Michael Saylor lays out his rules for any post-quantum Bitcoin upgrade: \u2022 Options, not requirements \u2022 No hard forks \u2022 No forcing anyone to move coins \u2022 Upgrades as insurance \"There is no reason to rush post-quantum cryptography into Bitcoin.\"",
-      "link": "https://x.com/BitcoinMagazine/status/2134742161702949027#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "",
-      "publishedAt": "2026-12-20T20:06:07+00:00",
-      "publishedTs": 1797797167.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "JUST IN: Adam Back says he thinks Satoshi Nakamoto will move his Bitcoin \ud83d\udc40 \u201ci think he'll move them :) let's see...\u201d",
-      "link": "https://x.com/BitcoinMagazine/status/2134727710341484565#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "",
-      "publishedAt": "2026-12-20T19:08:42+00:00",
-      "publishedTs": 1797793722.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
       "title": "A $50 billion Bitcoin bounty has sat in plain sight for nearly 18 years. Unclaimed. Here's why it never will be.",
       "link": "https://x.com/saylor/status/2134721059106763048#m",
       "source": "@saylor",
@@ -339,32 +365,6 @@
       "category": "x",
       "isTweet": true,
       "isRetweet": false
-    },
-    {
-      "title": "Is everything eventually going to be an ETF? Welcome to The ETF Playbook. Presented by @cakewallet & @quantifyfunds. Today's guest is @EricBalchunas, Global Head of ETF Research for @Bloomberg. Eric is one of the world's leading authorities on ETFs. We have a wide ranging convers",
-      "link": "https://x.com/TimKotzman/status/2134715021116555747#m",
-      "source": "@ericbalchunas",
-      "authorName": "Eric Balchunas",
-      "authorRole": "Bloomberg \u00b7 BTC ETF analyst",
-      "summary": "Is everything eventually going to be an ETF? Welcome to The ETF Playbook. Presented by @cakewallet & @quantifyfunds . Today's guest is @EricBalchunas , Global Head of ETF Research for @Bloomberg . Eric is one of the world's leading authorities on ETFs. We have a wide ranging conv",
-      "publishedAt": "2026-12-20T18:18:16+00:00",
-      "publishedTs": 1797790696.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
-    },
-    {
-      "title": "NEW pod w/ @get_hydrahost\u2019s Ariel Deschapelle (@NotASithLord) covering all things compute, AI & cybersecurity \ud83d\udc47 \ud83d\udd38Political economy of open weight vs frontier models \ud83d\udd38Risk modeling agentic swarms razing the iternet \ud83d\udd38Bitcoin\u2019s rise to the occasion https://youtu.be/h9JMRnkdMD4?is=_d",
-      "link": "https://x.com/DeSpencer_/status/2134704345098694966#m",
-      "source": "@BitcoinMagazine",
-      "authorName": "Bitcoin Magazine",
-      "authorRole": "Bitcoin media",
-      "summary": "NEW pod w/ @get_hydrahost \u2019s Ariel Deschapelle ( @NotASithLord ) covering all things compute, AI &amp; cybersecurity \ud83d\udc47 \ud83d\udd38Political economy of open weight vs frontier models \ud83d\udd38Risk modeling agentic swarms razing the iternet \ud83d\udd38Bitcoin\u2019s rise to the occasion youtu.be/h9JMRnkdMD4?is=_d1",
-      "publishedAt": "2026-12-20T17:35:51+00:00",
-      "publishedTs": 1797788151.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": true
     },
     {
       "title": "How should Bitcoin prepare for quantum computing? Michael Saylor's take: - Optional post-quantum signatures - No forced coin transfers - No hard fork needed - Keep existing signatures valid Treat upgrades as insurance. Take the time to get them right. 66-second recap\ud83d\udc47",
@@ -479,19 +479,6 @@
       "summary": "2 #BitcoinOG wallets moved all 4,341 $BTC ($198.2M) today after over 10 years of dormancy! arkm.com/explorer/address/14\u2026 arkm.com/explorer/address/1L\u2026",
       "publishedAt": "2026-12-19T05:45:06+00:00",
       "publishedTs": 1797659106.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "AguilaTrades(@AguilaTrades) is the new liquidation king! He's been liquidated 8 times in the past 24 hours alone, with a total of 591 $BTC ($26.46M) liquidated. His account is now down to just $21.1K. https://hyperbot.network/trader/0x1f250df59a777d61cb8bd043c12970f3afe4f925",
-      "link": "https://x.com/lookonchain/status/2134132605658529901#m",
-      "source": "@lookonchain",
-      "authorName": "Lookonchain",
-      "authorRole": "On-chain intelligence",
-      "summary": "AguilaTrades( @AguilaTrades ) is the new liquidation king! He's been liquidated 8 times in the past 24 hours alone, with a total of 591 $BTC ($26.46M) liquidated. His account is now down to just $21.1K. hyperbot.network/trader/0x1f\u2026",
-      "publishedAt": "2026-12-19T03:43:58+00:00",
-      "publishedTs": 1797651838.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
