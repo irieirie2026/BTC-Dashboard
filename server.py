@@ -1168,30 +1168,97 @@ def _options_strike_stats(contracts, index_price=None):
     }
 
 
-def _close_to_close_rv_30d() -> float | None:
-    """Annualized 30d close-to-close RV from the daily-close cache. Does not fit a model."""
-    try:
-        import math
+def _rv_from_closes(closes: list[float]) -> float | None:
+    import math
 
+    closes = [float(c) for c in closes][-31:]
+    rets = [
+        math.log(closes[i] / closes[i - 1])
+        for i in range(1, len(closes))
+        if closes[i - 1] > 0 and closes[i] > 0
+    ]
+    if len(rets) < 15:
+        return None
+    mean = sum(rets) / len(rets)
+    var = sum((ret - mean) ** 2 for ret in rets) / (len(rets) - 1)
+    ann = math.sqrt(var) * math.sqrt(365.0)
+    if not (ann > 0):
+        return None
+    return ann
+
+
+_RV_LIVE_CACHE_KEY = "options:rv-closes:v1"
+_RV_LIVE_TTL = 6 * 3600
+
+
+def _live_daily_closes() -> tuple[list[float], str | None]:
+    """Completed UTC daily BTC/USD closes from free public venues. Coinbase → Bitstamp → Kraken."""
+    today_ms = _normalize_day_ms(int(time.time() * 1000))
+
+    def coinbase():
+        rows = _fetch_json_url_short("https://api.exchange.coinbase.com/products/BTC-USD/candles?granularity=86400")
+        # [time, low, high, open, close, volume]
+        return sorted(
+            (int(r[0]) * 1000, float(r[4])) for r in rows if isinstance(r, list) and len(r) >= 5
+        )
+
+    def bitstamp():
+        data = _fetch_json_url_short("https://www.bitstamp.net/api/v2/ohlc/btcusd/?step=86400&limit=45")
+        rows = ((data or {}).get("data") or {}).get("ohlc") or []
+        return sorted((int(r["timestamp"]) * 1000, float(r["close"])) for r in rows)
+
+    def kraken():
+        data = _fetch_json_url_short("https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1440")
+        result = (data or {}).get("result") or {}
+        rows = next((v for k, v in result.items() if k != "last" and isinstance(v, list)), [])
+        return sorted((int(r[0]) * 1000, float(r[4])) for r in rows)
+
+    for name, fn in (("Coinbase", coinbase), ("Bitstamp", bitstamp), ("Kraken", kraken)):
+        try:
+            rows = fn()
+        except Exception:
+            continue
+        closes = [c for day, c in rows if day < today_ms and c > 0]
+        if len(closes) >= 16:
+            return closes, name
+    return [], None
+
+
+def _fetch_json_url_short(url, timeout=6):
+    req = urllib.request.Request(
+        url, headers={"User-Agent": BROWSER_UA, "Accept": "application/json"}
+    )
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return json.loads(resp.read().decode("utf-8", errors="replace"))
+
+
+def _close_to_close_rv_30d() -> float | None:
+    """Annualized 30d close-to-close RV from the daily-close cache. Does not fit a model.
+
+    The disk history file is gitignored, so Vercel does not ship it. Fall back to
+    live daily closes from free public venues, cached for 6h.
+    """
+    try:
         raw = json.loads(_stats_history_disk_path().read_text(encoding="utf-8"))
         closes = [
             float(day["close"])
             for day in (raw.get("days") or [])
             if isinstance(day, dict) and day.get("close")
-        ][-31:]
-        rets = [
-            math.log(closes[i] / closes[i - 1])
-            for i in range(1, len(closes))
-            if closes[i - 1] > 0 and closes[i] > 0
         ]
-        if len(rets) < 15:
-            return None
-        mean = sum(rets) / len(rets)
-        var = sum((ret - mean) ** 2 for ret in rets) / (len(rets) - 1)
-        ann = math.sqrt(var) * math.sqrt(365.0)
-        if not (ann > 0):
-            return None
-        return ann
+        rv = _rv_from_closes(closes)
+        if rv is not None:
+            return rv
+    except Exception:
+        pass
+    try:
+        cached = _cget(_RV_LIVE_CACHE_KEY, _RV_LIVE_TTL)
+        if isinstance(cached, dict) and isinstance(cached.get("rv"), (int, float)):
+            return float(cached["rv"])
+        closes, source = _live_daily_closes()
+        rv = _rv_from_closes(closes) if closes else None
+        if rv is not None:
+            _cset(_RV_LIVE_CACHE_KEY, {"rv": rv, "source": source}, _RV_LIVE_TTL)
+        return rv
     except Exception:
         return None
 
@@ -2532,12 +2599,140 @@ def _normalize_yahoo_quote(raw):
     }
 
 
+def _yahoo_chart_result(symbol, range_="3mo", timeout=8):
+    """Yahoo public chart JSON via stdlib. Works where yfinance is not installed (Vercel)."""
+    from urllib.parse import quote
+
+    url = (
+        "https://query1.finance.yahoo.com/v8/finance/chart/"
+        + quote(str(symbol), safe="")
+        + f"?range={range_}&interval=1d"
+    )
+    # Yahoo answers 429 to full browser UA strings from some egress; plain UA passes.
+    last = None
+    data = None
+    for host in ("query1", "query2"):
+        req = urllib.request.Request(
+            url.replace("query1.finance", host + ".finance"),
+            headers={"User-Agent": "Mozilla/5.0", "Accept": "application/json"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as resp:
+                data = json.loads(resp.read().decode("utf-8", errors="replace"))
+            break
+        except Exception as exc:
+            last = exc
+    if data is None:
+        raise last
+    result = ((data or {}).get("chart") or {}).get("result") or []
+    return result[0] if result else None
+
+
+def _yahoo_chart_rows(result):
+    ts = (result or {}).get("timestamp") or []
+    quote_rows = (((result or {}).get("indicators") or {}).get("quote") or [{}])[0]
+    closes = quote_rows.get("close") or []
+    rows = []
+    for stamp, close in zip(ts, closes):
+        if close is None:
+            continue
+        try:
+            day = datetime.fromtimestamp(int(stamp), tz=timezone.utc).strftime("%Y-%m-%d")
+            rows.append((day, float(close)))
+        except (TypeError, ValueError, OSError, OverflowError):
+            continue
+    return rows
+
+
+def _quote_from_yahoo_chart_result(symbol, result):
+    meta = (result or {}).get("meta") or {}
+    rows = _yahoo_chart_rows(result)
+    price = meta.get("regularMarketPrice")
+    try:
+        price = float(price) if price is not None else None
+    except (TypeError, ValueError):
+        price = None
+    if price is None and rows:
+        price = rows[-1][1]
+    if price is None:
+        return None
+    # Previous session close: the daily bar before the latest one.
+    prev = rows[-2][1] if len(rows) >= 2 else None
+    if prev is None and meta.get("chartPreviousClose") is not None:
+        try:
+            prev = float(meta.get("chartPreviousClose"))
+        except (TypeError, ValueError):
+            prev = None
+    change = (price - prev) if prev is not None else None
+    change_pct = (change / prev) * 100.0 if prev not in (None, 0) and change is not None else None
+    return {
+        "symbol": symbol,
+        "name": meta.get("shortName") or meta.get("longName") or _symbol_label(symbol),
+        "price": price,
+        "change": change,
+        "changePct": change_pct,
+        "currency": meta.get("currency") or "USD",
+        "marketState": meta.get("marketState") or "REGULAR",
+        "previousClose": prev,
+    }
+
+
+def fetch_yahoo_chart_quotes(symbols):
+    unique = [sym for sym in dict.fromkeys(symbols) if sym]
+
+    def one(sym):
+        try:
+            result = _yahoo_chart_result(sym, "5d", timeout=8)
+            return sym, (_quote_from_yahoo_chart_result(sym, result) if result else None)
+        except Exception:
+            return sym, None
+
+    out = {}
+    if not unique:
+        return out
+    with ThreadPoolExecutor(max_workers=min(8, len(unique))) as pool:
+        for sym, quote_row in pool.map(one, unique):
+            if quote_row:
+                out[sym] = quote_row
+    return out
+
+
+def fetch_yahoo_chart_series(symbol, range_="3mo"):
+    try:
+        result = _yahoo_chart_result(symbol, range_ or "3mo", timeout=10)
+    except Exception:
+        result = None
+    rows = _yahoo_chart_rows(result) if result else []
+    days = 90 if range_ == "3mo" else 5
+    meta = (result or {}).get("meta") or {}
+    return {
+        "symbol": symbol,
+        "label": meta.get("shortName") or _symbol_label(symbol),
+        "currency": meta.get("currency") or "USD",
+        "points": [{"date": day, "close": close} for day, close in rows[-days:]],
+    }
+
+
 def fetch_yahoo_quotes(symbols):
-    return fetch_yfinance_quotes(symbols)
+    if YFINANCE_AVAILABLE:
+        try:
+            quotes = fetch_yfinance_quotes(symbols)
+            if quotes:
+                return quotes
+        except Exception:
+            pass
+    return fetch_yahoo_chart_quotes(symbols)
 
 
 def fetch_yahoo_chart(symbol, range_="3mo"):
-    return fetch_yfinance_chart(symbol, range_=range_)
+    if YFINANCE_AVAILABLE:
+        try:
+            chart = fetch_yfinance_chart(symbol, range_=range_)
+            if chart and chart.get("points"):
+                return chart
+        except Exception:
+            pass
+    return fetch_yahoo_chart_series(symbol, range_=range_)
 
 
 _SYMBOL_RE = re.compile(r"^[A-Za-z0-9.\-=^]{1,12}$")
@@ -2807,14 +3002,10 @@ def _asof_backward(obs, dates):
 
 def _fetch_fed_net_liquidity(cfg):
     """WALCL (millions → billions) minus RRP and TGA, aligned on WALCL dates."""
-    from macro_data.fred_csv import fetch_fred_csv
+    return _fetch_macro_liquidity(cfg)
 
-    series_ids = ("WALCL", "RRPONTSYD", "WTREGEN")
-    fetched = {}
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        for sid, obs in zip(series_ids, pool.map(fetch_fred_csv, series_ids)):
-            fetched[sid] = sorted(obs or [], key=lambda row: row[0])
 
+def _assemble_fed_net_liquidity(cfg, fetched):
     walcl = fetched["WALCL"]
     dates = [day for day, _ in walcl]
     rrp_at = _asof_backward(fetched["RRPONTSYD"], dates)
@@ -2900,6 +3091,121 @@ def _fetch_fed_net_liquidity(cfg):
     }
 
 
+_H41_ZIP_URL = "https://www.federalreserve.gov/datadownload/Output.aspx?rel=H41&filetype=zip"
+# Wednesday level, not seasonally adjusted, millions of dollars.
+_H41_NET_LIQ_SERIES = {
+    "WALCL": "RESPPMA_N.WW",  # Total assets
+    "RRPO": "RESPPLLRD_N.WW",  # Reverse repos: others (ON RRP counterparties ex foreign official)
+    "WTREGEN": "RESPPLLDT_XAW_N.WW",  # U.S. Treasury general account, weekly average (= FRED WTREGEN)
+}
+_MACRO_LIQ_LAST_GOOD_KEY = "macro:liquidity:lastgood:v1"
+
+
+def _fetch_h41_net_liquidity_series(timeout=25):
+    """Fed H.4.1 Data Download package (free, no key). Returns FRED-unit series."""
+    import io
+    import zipfile
+
+    req = urllib.request.Request(_H41_ZIP_URL, headers={"User-Agent": "Mozilla/5.0"})
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        blob = resp.read()
+    wanted = {v: k for k, v in _H41_NET_LIQ_SERIES.items()}
+    found = {k: [] for k in _H41_NET_LIQ_SERIES}
+    current = None
+    with zipfile.ZipFile(io.BytesIO(blob)) as zf:
+        member = next(n for n in zf.namelist() if n.endswith("H41_data.xml"))
+        with zf.open(member) as fh:
+            for event, elem in ET.iterparse(fh, events=("start", "end")):
+                tag = elem.tag.rsplit("}", 1)[-1]
+                if event == "start" and tag == "Series":
+                    current = wanted.get(elem.attrib.get("SERIES_NAME"))
+                elif event == "end" and tag == "Obs":
+                    if current:
+                        try:
+                            found[current].append(
+                                (elem.attrib["TIME_PERIOD"][:10], float(elem.attrib["OBS_VALUE"]))
+                            )
+                        except (KeyError, TypeError, ValueError):
+                            pass
+                    elem.clear()
+                elif event == "end" and tag == "Series":
+                    current = None
+                    elem.clear()
+    for key in found:
+        found[key].sort(key=lambda row: row[0])
+    # FRED RRPONTSYD is in billions; H.4.1 is in millions.
+    rrp = dict(found["RRPO"])
+    return {
+        "WALCL": found["WALCL"],
+        "WTREGEN": found["WTREGEN"],
+        "RRPONTSYD": sorted((day, val / 1000.0) for day, val in rrp.items()),
+    }
+
+
+def _macro_liquidity_last_good():
+    try:
+        from cache.service import get_stale
+
+        hit = get_stale(_MACRO_LIQ_LAST_GOOD_KEY)
+    except Exception:
+        hit = None
+    if hit and isinstance(hit[0], dict) and hit[0].get("points"):
+        return hit
+    return None
+
+
+def _fetch_macro_liquidity(cfg):
+    """FRED first with a short budget; Fed H.4.1 package when FRED stalls; then last-good."""
+    from macro_data.fred_csv import fetch_fred_csv
+
+    series_ids = ("WALCL", "RRPONTSYD", "WTREGEN")
+    fetched = {}
+    deadline = time.monotonic() + 12.0
+    for sid in series_ids:
+        remaining = deadline - time.monotonic()
+        if remaining <= 0.5:
+            fetched[sid] = []
+            continue
+        try:
+            fetched[sid] = sorted(
+                fetch_fred_csv(sid, timeout=min(6.0, remaining), budget=remaining) or [],
+                key=lambda row: row[0],
+            )
+        except Exception:
+            fetched[sid] = []
+    source = "FRED"
+    if not all(fetched.get(sid) for sid in series_ids):
+        try:
+            h41 = _fetch_h41_net_liquidity_series()
+        except Exception:
+            h41 = {}
+        if isinstance(h41, dict) and all(h41.get(sid) for sid in series_ids):
+            fetched = h41
+            source = "Federal Reserve H.4.1"
+    payload = _assemble_fed_net_liquidity(cfg, fetched)
+    if payload.get("points"):
+        payload["source"] = source
+        try:
+            from cache.service import set as cache_set_any
+
+            cache_set_any(_MACRO_LIQ_LAST_GOOD_KEY, payload, ttl=30 * 86400)
+        except Exception:
+            pass
+        return payload
+    last = _macro_liquidity_last_good()
+    if last:
+        data, age = last
+        out = dict(data)
+        out["stale"] = True
+        out["fromCache"] = True
+        out["status"] = "STALE LAST-GOOD"
+        out["ageSec"] = round(float(age), 1)
+        return out
+    payload["error"] = "Net liquidity unavailable: FRED and Federal Reserve H.4.1 returned no data"
+    payload["partial"] = True
+    payload["stale"] = True
+    return payload
+
 def _fetch_macro_section(section):
     cfg = MACRO_SECTIONS.get(section)
     if not cfg:
@@ -2933,7 +3239,7 @@ def _fetch_macro_section(section):
         "table": table,
         "chart": chart,
         "chartLabel": cfg.get("chartLabel", cfg["chart"]),
-        "source": "Yahoo Finance via yfinance",
+        "source": "Yahoo Finance via yfinance" if YFINANCE_AVAILABLE else "Yahoo Finance chart API",
         "fetchedAt": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
     }
 

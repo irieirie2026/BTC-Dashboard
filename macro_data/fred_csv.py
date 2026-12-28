@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import io
 import threading
+import time
 import urllib.error
 import urllib.request
 
@@ -58,14 +59,20 @@ def _parse_fred_csv(text: str, series_id: str) -> list[tuple[str, float]]:
     return out
 
 
-def _fetch_one(url: str) -> str:
+def _fetch_one(url: str, timeout: float = 25) -> str:
     # urllib speaks HTTP/1.1. curl's HTTP/2 to this host is reset before a body.
     req = urllib.request.Request(url, headers=_HEADERS)
-    with urllib.request.urlopen(req, timeout=25) as resp:
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
         return resp.read().decode("utf-8", errors="replace")
 
 
-def fetch_fred_csv(series_id: str, *, refresh: bool = False) -> list[tuple[str, float]]:
+def fetch_fred_csv(
+    series_id: str,
+    *,
+    refresh: bool = False,
+    timeout: float = 25,
+    budget: float | None = None,
+) -> list[tuple[str, float]]:
     """
     Returns ascending (YYYY-MM-DD, value) pairs for a FRED series.
     Only a non-empty parse is cached. Failures return [] and do not write the cache.
@@ -78,15 +85,33 @@ def fetch_fred_csv(series_id: str, *, refresh: bool = False) -> list[tuple[str, 
             _LAST_ERROR.pop(series_id, None)
             return [(row[0], float(row[1])) for row in cached]
 
+    deadline = None if budget is None else time.monotonic() + float(budget)
     last_error = "FRED returned no observations"
     out: list[tuple[str, float]] = []
     with _FETCH_LOCK:
         for template in _URLS:
+            attempt_timeout = float(timeout)
+            if deadline is not None:
+                remaining = deadline - time.monotonic()
+                if remaining <= 0.5:
+                    last_error = f"FRED budget exhausted for {series_id}"
+                    break
+                attempt_timeout = min(attempt_timeout, remaining)
             url = template.format(series=series_id)
             try:
-                text = _fetch_one(url).strip()
+                text = _fetch_one(url, timeout=attempt_timeout).strip()
+            except TimeoutError:
+                last_error = f"FRED timed out for {series_id}"
+                # A stalled host stalls the mirror URL too. Do not spend the budget twice.
+                break
             except urllib.error.HTTPError as exc:
                 last_error = f"FRED HTTP {exc.code} for {series_id}"
+                continue
+            except urllib.error.URLError as exc:
+                if isinstance(getattr(exc, "reason", None), TimeoutError):
+                    last_error = f"FRED timed out for {series_id}"
+                    break
+                last_error = f"FRED fetch failed for {series_id}: {type(exc).__name__}: {exc}"
                 continue
             except Exception as exc:
                 last_error = f"FRED fetch failed for {series_id}: {type(exc).__name__}: {exc}"

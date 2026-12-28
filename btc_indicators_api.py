@@ -1499,6 +1499,40 @@ def _kick_snapshot_build() -> None:
     threading.Thread(target=_run, daemon=True, name="btc-snapshot-refresh").start()
 
 
+def _cold_start_snapshot() -> dict[str, Any] | None:
+    """Inline snapshot for a cold instance with nothing persisted. None if no cell filled."""
+    if not _SNAPSHOT_BUILD_LOCK.acquire(blocking=False):
+        return None
+    try:
+        cells = _fill_missing_snapshot_cells({})
+        cells = {k: v for k, v in (cells or {}).items() if isinstance(v, dict)}
+        if not any(
+            isinstance(cell, dict) and cell.get("value") is not None for cell in cells.values()
+        ):
+            return None
+        payload = _finalize_snapshot_payload(
+            cells,
+            source_chain="Cold-start live fill · Alternative.me · CoinGecko · Coin Metrics · Mempool.space · exchanges",
+            fast_path=True,
+            from_cache=False,
+            refresh=False,
+        )
+        payload["coldStart"] = True
+        payload["warming"] = False
+        missing = [k for k in _SNAPSHOT_LIVE_KEYS if _cell_value_missing(k, cells.get(k))]
+        if missing:
+            payload["partial"] = True
+            payload["missingCells"] = missing
+        if payload.get("cells"):
+            cache_set(_SNAPSHOT_CACHE_KEY, payload, ttl=_SNAPSHOT_TTL)
+        return _restamp_netflow_preliminary(payload)
+    except Exception as exc:
+        print(f"Cold-start snapshot skipped: {exc}", flush=True)
+        return None
+    finally:
+        _SNAPSHOT_BUILD_LOCK.release()
+
+
 def get_snapshot_payload(*, refresh: bool = False) -> dict[str, Any]:
     """Serve a stored snapshot at once. A refresh rebuilds under one shared lock.
 
@@ -1516,12 +1550,20 @@ def get_snapshot_payload(*, refresh: bool = False) -> dict[str, Any]:
                 out["cells"] = cells
                 return _restamp_netflow_preliminary(out)
         stale = cache_get_stale(_SNAPSHOT_CACHE_KEY)
-        _kick_snapshot_build()
+        if stale and isinstance(stale[0], dict):
+            _kick_snapshot_build()
+        elif isinstance(cached, dict):
+            _kick_snapshot_build()
         if stale and isinstance(stale[0], dict):
             data, age = stale
             return _restamp_netflow_preliminary(_tag_stale_snapshot(data, age))
         if isinstance(cached, dict):
             return _restamp_netflow_preliminary(_tag_stale_snapshot(cached, 0.0))
+        # Serverless freezes background threads once the response is sent, so the
+        # warm-up thread never lands a snapshot. Build a bounded live snapshot inline.
+        built = _cold_start_snapshot()
+        if built is not None:
+            return built
         return _empty_snapshot_shell()
 
     with _SNAPSHOT_BUILD_LOCK:

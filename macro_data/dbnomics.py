@@ -6,7 +6,10 @@ import math
 import time
 from typing import Any
 
-import requests
+try:
+    import requests
+except ImportError:  # Vercel runtime has no third-party packages
+    requests = None
 
 from macro_data.cache import cache_get, cache_set
 

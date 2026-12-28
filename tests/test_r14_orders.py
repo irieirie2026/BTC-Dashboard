@@ -298,11 +298,15 @@ def test_fred_timeout_uses_bls_cpi():
 
     fred.fetch_fred_csv = boom
     api._BLS_FETCH = lambda: list(obs)
+    saved_fallbacks = api._US_FALLBACKS
+    # Offline test: the non-CPI fallbacks (BLS/BEA/Treasury) are disabled here.
+    api._US_FALLBACKS = {"CPIAUCNS": saved_fallbacks["CPIAUCNS"]}
     try:
         body = api.get_us_fred_payload(refresh=True)
     finally:
         fred.fetch_fred_csv = original
         api._BLS_FETCH = None
+        api._US_FALLBACKS = saved_fallbacks
     row = body["latest"]["CPIAUCNS"]
     assert row["status"] == "ok"
     assert row["source"] == "BLS"
