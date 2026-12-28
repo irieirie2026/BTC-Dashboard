@@ -5811,6 +5811,10 @@ def _warm_startup_caches() -> None:
     )
 
     _start_side_warmers()
+    import threading
+
+    threading.Thread(target=_perp_refresh_loop, daemon=True, name="btc-perp-refresh").start()
+    threading.Thread(target=_warm_timeseries_suites, daemon=True, name="btc-warm-ts").start()
     while True:
         started = time.time()
         try:
@@ -5868,6 +5872,34 @@ def _warm_startup_caches() -> None:
             print(f"Metrics cache warm skipped: {exc}", flush=True)
         elapsed = time.time() - started
         time.sleep(max(1.0, WARM_LOOP_SEC - elapsed))
+
+
+# The shared warm loop can stall behind a slow step (whale scan, snapshot),
+# and /api/market/perp idle reads serve the cached copy without fetching.
+# This loop keeps that copy inside CACHE_TTL on its own.
+PERP_REFRESH_SEC = 45
+
+
+def _warm_timeseries_suites() -> None:
+    """Fill the time-series suite disk cache so /api/stats/timeseries never computes inline."""
+    try:
+        from timeseries_models import warm_timeseries_suites
+
+        warm_timeseries_suites()
+        print("Time-series suite cache warmed", flush=True)
+    except Exception as exc:
+        print(f"Time-series suite warm skipped: {exc}", flush=True)
+
+
+def _perp_refresh_loop() -> None:
+    from market_feed import get_perp_snapshot
+
+    while True:
+        try:
+            get_perp_snapshot(refresh=True)
+        except Exception as exc:
+            print(f"Perp refresh skipped: {exc}", flush=True)
+        time.sleep(PERP_REFRESH_SEC)
 
 
 def start_background_workers() -> None:

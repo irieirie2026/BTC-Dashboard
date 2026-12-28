@@ -8,6 +8,7 @@ Pure NumPy core; optional statsmodels for ARIMA/VAR when installed.
 from __future__ import annotations
 
 import math
+import threading
 import time
 from typing import Any, Callable
 
@@ -74,6 +75,9 @@ def _now_iso() -> str:
     return time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime())
 
 
+_ts_expired: dict[str, tuple[float, dict[str, Any]]] = {}
+
+
 def _cache_get(key: str) -> dict[str, Any] | None:
     hit = _CACHE.get(key)
     if not hit:
@@ -81,6 +85,7 @@ def _cache_get(key: str) -> dict[str, Any] | None:
     ts, val = hit
     if time.time() - ts > _CACHE_TTL:
         _CACHE.pop(key, None)
+        _ts_expired[key] = hit
         return None
     return val
 
@@ -1984,21 +1989,14 @@ def _product_version() -> str:
         return "0"
 
 
-def get_timeseries_suite_payload(
+def _compute_timeseries_suite_payload(
     *,
     days: int = 3650,
     models: list[str] | None = None,
-    refresh: bool = False,
 ) -> dict[str, Any]:
     days = max(180, min(int(days or 3650), 8000))
     version = _product_version()
     key = f"ts:suite:v14:{version}:{days}:{','.join(models or [])}"
-    if not refresh:
-        cached = _cache_get(key)
-        if cached is not None and cached.get("productVersion") == version:
-            out = dict(cached)
-            out["fromCache"] = True
-            return out
 
     data = _load_btc(days)
     macro_raw = _load_macro_aligned(data["dates"])
@@ -2563,7 +2561,174 @@ def get_timeseries_suite_payload(
         "productVersion": _product_version(),
     }
     _cache_set(key, payload)
+    _disk_suite_save(key, payload)
     return payload
+
+
+# ---------------------------------------------------------------------------
+# Suite cache: memory + disk, with the compute kept off the request path.
+#
+# A cold suite takes ~30s (days=365) to ~90s (days=3650). The in-memory cache
+# dies with the process and expires after _CACHE_TTL, so the first read after a
+# restart or expiry used to compute inline and the client timed out. Reads now
+# serve the last computed suite (memory or disk) and recompute in a background
+# thread. With nothing cached, the request waits at most TS_COLD_WAIT_SEC and
+# then returns an explicit "computing" payload instead of hanging.
+# ---------------------------------------------------------------------------
+
+TS_COLD_WAIT_SEC = 8.0
+_TS_DISK_PREFIX = "ts-suite-"
+_ts_jobs: dict[str, threading.Event] = {}
+_ts_jobs_lock = threading.Lock()
+
+
+def _ts_disk_dir() -> Path:
+    import os
+    from pathlib import Path
+
+    explicit = (os.environ.get("BTC_DASH_DATA_DIR") or "").strip()
+    if explicit:
+        return Path(explicit)
+    return Path(__file__).resolve().parent / "data"
+
+
+def _ts_disk_path(key: str):
+    import hashlib
+
+    digest = hashlib.sha1(key.encode("utf-8")).hexdigest()[:20]
+    return _ts_disk_dir() / f"{_TS_DISK_PREFIX}{digest}.json"
+
+
+def _disk_suite_save(key: str, payload: dict[str, Any]) -> None:
+    import json
+    import os
+
+    try:
+        path = _ts_disk_path(key)
+        path.parent.mkdir(parents=True, exist_ok=True)
+        tmp = path.with_name(path.name + f".{os.getpid()}.tmp")
+        tmp.write_text(json.dumps({"key": key, "savedAt": time.time(), "payload": payload}), encoding="utf-8")
+        os.replace(tmp, path)
+    except (OSError, TypeError, ValueError):
+        pass
+
+
+def _disk_suite_load(key: str) -> tuple[float, dict[str, Any]] | None:
+    import json
+
+    try:
+        raw = json.loads(_ts_disk_path(key).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+    if not isinstance(raw, dict) or raw.get("key") != key:
+        return None
+    payload = raw.get("payload")
+    if not isinstance(payload, dict) or not payload.get("models"):
+        return None
+    try:
+        saved = float(raw.get("savedAt"))
+    except (TypeError, ValueError):
+        return None
+    return saved, payload
+
+
+def _ts_start_job(key: str, days: int, models: list[str] | None) -> threading.Event:
+    """Start one background compute per key. Returns the event set when it ends."""
+    with _ts_jobs_lock:
+        ev = _ts_jobs.get(key)
+        if ev is not None:
+            return ev
+        ev = threading.Event()
+        _ts_jobs[key] = ev
+
+    def run() -> None:
+        try:
+            _compute_timeseries_suite_payload(days=days, models=models)
+        except Exception:
+            pass
+        finally:
+            with _ts_jobs_lock:
+                _ts_jobs.pop(key, None)
+            ev.set()
+
+    threading.Thread(target=run, daemon=True, name="ts-suite-compute").start()
+    return ev
+
+
+def _ts_cached_reply(payload: dict[str, Any], age: float) -> dict[str, Any]:
+    out = dict(payload)
+    out["fromCache"] = True
+    if age > _CACHE_TTL:
+        out["stale"] = True
+    return out
+
+
+def get_timeseries_suite_payload(
+    *,
+    days: int = 3650,
+    models: list[str] | None = None,
+    refresh: bool = False,
+) -> dict[str, Any]:
+    days = max(180, min(int(days or 3650), 8000))
+    version = _product_version()
+    key = f"ts:suite:v14:{version}:{days}:{','.join(models or [])}"
+
+    if refresh:
+        return _compute_timeseries_suite_payload(days=days, models=models)
+
+    fresh = _cache_get(key)
+    if fresh is not None and fresh.get("productVersion") == version:
+        return _ts_cached_reply(fresh, 0.0)
+
+    # _cache_get drops an expired entry. Keep it to serve stale while the
+    # background job recomputes.
+    hit = _ts_expired.pop(key, None)
+    if hit and hit[1].get("productVersion") == version:
+        ts, val = hit
+        _CACHE[key] = hit
+        _ts_start_job(key, days, models)
+        return _ts_cached_reply(val, time.time() - ts)
+
+    disk = _disk_suite_load(key)
+    if disk and disk[1].get("productVersion") == version:
+        saved, val = disk
+        _CACHE[key] = (saved, val)
+        age = time.time() - saved
+        if age > _CACHE_TTL:
+            _ts_start_job(key, days, models)
+        return _ts_cached_reply(val, age)
+
+    ev = _ts_start_job(key, days, models)
+    ev.wait(TS_COLD_WAIT_SEC)
+    hit = _CACHE.get(key)
+    if hit and hit[1].get("productVersion") == version:
+        out = dict(hit[1])
+        out["fromCache"] = False
+        return out
+    return {
+        "asOf": _now_iso(),
+        "daysRequested": days,
+        "models": [],
+        "computing": True,
+        "error": "Time-series suite is still computing and no cached suite exists yet. Retry shortly.",
+        "fromCache": False,
+        "productVersion": version,
+    }
+
+
+def warm_timeseries_suites(days_list: tuple[int, ...] = (3650, 365)) -> None:
+    """Compute the default suites in the background when no cached copy exists."""
+    version = _product_version()
+    for d in days_list:
+        days = max(180, min(int(d), 8000))
+        key = f"ts:suite:v14:{version}:{days}:"
+        if key in _CACHE:
+            continue
+        disk = _disk_suite_load(key)
+        if disk and time.time() - disk[0] <= _CACHE_TTL:
+            continue
+        _ts_start_job(key, days, None).wait()
+
 
 
 def get_timeseries_model_payload(
