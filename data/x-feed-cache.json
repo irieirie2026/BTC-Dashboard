@@ -1,7 +1,46 @@
 {
-  "fetchedAt": "2026-12-28T00:34:44Z",
+  "fetchedAt": "2026-12-28T07:43:26Z",
   "source": "nitter.perennialte.ch",
   "tweets": [
+    {
+      "title": "BREAKING: Mt. Gox moved 34,358 $BTC ($1.66B) in the past hour! https://arkm.com/explorer/entity/mt-gox",
+      "link": "https://x.com/lookonchain/status/2137418372161946020#m",
+      "source": "@lookonchain",
+      "authorName": "Lookonchain",
+      "authorRole": "On-chain intelligence",
+      "summary": "BREAKING: Mt. Gox moved 34,358 $BTC ($1.66B) in the past hour! arkm.com/explorer/entity/mt-\u2026",
+      "publishedAt": "2026-12-28T05:20:25+00:00",
+      "publishedTs": 1798435225.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "This mysterious whale swapped another 407.6 $BTC ($19.8M) for 12,640 $ETH ($19.8M) over the past 20 hours. Since Nov 24, this whale has swapped a total of 6,359 $BTC ($308.3M now) for 203,122 $ETH ($317M now). https://arkm.com/explorer/entity/06a0c05c-1663-4099-9e80-f1a797b85b31",
+      "link": "https://x.com/lookonchain/status/2137400266286944559#m",
+      "source": "@lookonchain",
+      "authorName": "Lookonchain",
+      "authorRole": "On-chain intelligence",
+      "summary": "This mysterious whale swapped another 407.6 $BTC ($19.8M) for 12,640 $ETH ($19.8M) over the past 20 hours. Since Nov 24, this whale has swapped a total of 6,359 $BTC ($308.3M now) for 203,122 $ETH ($317M now). arkm.com/explorer/entity/06a\u2026",
+      "publishedAt": "2026-12-28T04:08:29+00:00",
+      "publishedTs": 1798430909.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
+    {
+      "title": "MetaPlanet has received 7,832 $BTC($388.8M) over the past 2 days. https://arkm.com/explorer/entity/metaplanet-2",
+      "link": "https://x.com/lookonchain/status/2137361117433442538#m",
+      "source": "@lookonchain",
+      "authorName": "Lookonchain",
+      "authorRole": "On-chain intelligence",
+      "summary": "MetaPlanet has received 7,832 $BTC ($388.8M) over the past 2 days. arkm.com/explorer/entity/met\u2026",
+      "publishedAt": "2026-12-28T01:32:55+00:00",
+      "publishedTs": 1798421575.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": false
+    },
     {
       "title": "AI may take your job. It can't take your Bitcoin.",
       "link": "https://x.com/saylor/status/2137257739235831810#m",
@@ -37,19 +76,6 @@
       "summary": "",
       "publishedAt": "2026-12-27T18:22:09+00:00",
       "publishedTs": 1798395729.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "Serious question about Yud and the rationalists They want to persuade people of their cause right? Their cause, according to them, is existentially important, right? Every other concern pales in comparison, yes? And good aesthetics and presentation are an inherent aspect of persu",
-      "link": "https://x.com/nic_carter/status/2137234540036784482#m",
-      "source": "@nic_carter",
-      "authorName": "Nic Carter",
-      "authorRole": "Castle Island \u00b7 Bitcoin research",
-      "summary": "Serious question about Yud and the rationalists They want to persuade people of their cause right? Their cause, according to them, is existentially important, right? Every other concern pales in comparison, yes? And good aesthetics and presentation are an inherent aspect of persu",
-      "publishedAt": "2026-12-27T17:09:56+00:00",
-      "publishedTs": 1798391396.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
@@ -432,6 +458,19 @@
       "isRetweet": true
     },
     {
+      "title": "What Should Your Ideal Crypto ETF Portfolio Look Like? In this exclusive interaction with James Seyffart (@Jseyff), Senior Research Analyst at Bloomberg Intelligence, we explore the future of Bitcoin ETFs, institutional adoption, quantum computing risks and the growing tokenizati",
+      "link": "https://x.com/reallive3tv/status/2136016530274201644#m",
+      "source": "@JSeyff",
+      "authorName": "James Seyff",
+      "authorRole": "Bloomberg \u00b7 ETF research",
+      "summary": "What Should Your Ideal Crypto ETF Portfolio Look Like? In this exclusive interaction with James Seyffart ( @Jseyff ), Senior Research Analyst at Bloomberg Intelligence, we explore the future of Bitcoin ETFs, institutional adoption, quantum computing risks and the growing tokeniza",
+      "publishedAt": "2026-12-24T08:30:00+00:00",
+      "publishedTs": 1798101000.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
       "title": "BREAKING: \ud83c\uddfa\ud83c\uddf8 Gemini announces 99.87% of its Bitcoin and UTXO assets are now in addresses with unexposed public keys \ud83d\udc40 \"We officially completed our migration tonight\u2026\" says CPO Eric Kuhn \ud83d\udc4f",
       "link": "https://x.com/BitcoinMagazine/status/2135920194526515375#m",
       "source": "@BitcoinMagazine",
@@ -648,6 +687,19 @@
       "summary": "I joined @chasepalmieri to discuss how we\u2019re building Digital Credit at @Strategy . We talked about what investors look for in $STRC , how we allocate capital, and what I\u2019m watching for Bitcoin in 2027. 00:20 - How $STRC and $STRF serve different investors 04:01 - Great products,",
       "publishedAt": "2026-12-22T19:53:30+00:00",
       "publishedTs": 1797969210.0,
+      "category": "x",
+      "isTweet": true,
+      "isRetweet": true
+    },
+    {
+      "title": "ETF issuers have spent decades figuring out how to reach investors and financial advisors. Their next challenge may be figuring out how to reach the algorithms advising them. \u23ef\ufe0f @JSeyff makes the case on @ETFPrime.",
+      "link": "https://x.com/ETFDb/status/2135424582417055819#m",
+      "source": "@JSeyff",
+      "authorName": "James Seyff",
+      "authorRole": "Bloomberg \u00b7 ETF research",
+      "summary": "ETF issuers have spent decades figuring out how to reach investors and financial advisors. Their next challenge may be figuring out how to reach the algorithms advising them. \u23ef\ufe0f @JSeyff makes the case on @ETFPrime . Video",
+      "publishedAt": "2026-12-22T17:17:49+00:00",
+      "publishedTs": 1797959869.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": true
@@ -908,19 +960,6 @@
       "summary": "\u20bf\ud835\udde5\ud835\uddd8\ud835\uddd4\ud835\uddde\ud835\udddc\ud835\udde1\ud835\uddda: Developer sends quantum proof Bitcoin transaction using a $5 hardware wallet https://nitter.perennialte.ch/t.co/jMOKH1HcVn Video",
       "publishedAt": "2026-12-15T01:21:18+00:00",
       "publishedTs": 1797297678.0,
-      "category": "x",
-      "isTweet": true,
-      "isRetweet": false
-    },
-    {
-      "title": "THREAD Talks from @bitcoin2019conf #bitcoin2019",
-      "link": "https://x.com/BitcoinArchives/status/1145010218901876737#m",
-      "source": "@BitcoinArchives",
-      "authorName": "Bitcoin Archives",
-      "authorRole": "Historical BTC content",
-      "summary": "",
-      "publishedAt": "2019-06-29T16:44:44+00:00",
-      "publishedTs": 1561826684.0,
       "category": "x",
       "isTweet": true,
       "isRetweet": false
