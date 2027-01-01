@@ -446,6 +446,94 @@ def _fetch_bls_cpi_nsa() -> list[tuple[str, float]]:
     return _bls_points_from_payload(payload if isinstance(payload, dict) else {})
 
 
+
+def _http_text(url: str, *, data: bytes | None = None, timeout: float = 15) -> str:
+    import urllib.request
+
+    headers = {"User-Agent": "Mozilla/5.0", "Accept": "*/*"}
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout) as resp:
+        return resp.read().decode("utf-8", errors="replace")
+
+
+def _treasury_curve_points(kind: str, column: str, years: int = 3) -> list[tuple[str, float]]:
+    """U.S. Treasury daily par yield curve CSV (free, no key). Dates ascending."""
+    import csv
+    import io
+
+    this_year = time.gmtime().tm_year
+    out: dict[str, float] = {}
+    for year in range(this_year - years + 1, this_year + 1):
+        url = (
+            f"https://home.treasury.gov/resource-center/data-chart-center/interest-rates/"
+            f"daily-treasury-rates.csv/{year}/all?type={kind}&field_tdr_date_value={year}&page&_format=csv"
+        )
+        try:
+            text = _http_text(url, timeout=12)
+        except Exception:
+            continue
+        reader = csv.DictReader(io.StringIO(text))
+        for row in reader:
+            raw_date = (row.get("Date") or "").strip()
+            raw_val = (row.get(column) or "").strip()
+            if not raw_date or not raw_val:
+                continue
+            try:
+                month, day, yyyy = raw_date.split("/")
+                out[f"{int(yyyy):04d}-{int(month):02d}-{int(day):02d}"] = float(raw_val)
+            except ValueError:
+                continue
+    return sorted(out.items())
+
+
+def _bls_series_points(series_id: str) -> list[tuple[str, float]]:
+    """BLS public API v1 (free, no key). Monthly observations, ascending."""
+    import json
+
+    year = time.gmtime().tm_year
+    body = json.dumps(
+        {"seriesid": [series_id], "startyear": str(year - 3), "endyear": str(year)}
+    ).encode()
+    payload = json.loads(
+        _http_text("https://api.bls.gov/publicAPI/v1/timeseries/data/", data=body, timeout=15)
+    )
+    return sorted(_bls_points_from_payload(payload if isinstance(payload, dict) else {}))
+
+
+def _bea_core_pce_points() -> list[tuple[str, float]]:
+    """BEA NIPA monthly table file, series DPCCRG (core PCE price index)."""
+    text = _http_text("https://apps.bea.gov/national/Release/TXT/NipaDataM.txt", timeout=25)
+    out: list[tuple[str, float]] = []
+    for line in text.splitlines():
+        if not line.startswith("DPCCRG,"):
+            continue
+        parts = line.split(",")
+        if len(parts) < 3:
+            continue
+        period = parts[1].strip()
+        if len(period) != 7 or period[4] != "M":
+            continue
+        try:
+            value = float(",".join(parts[2:]).replace('"', "").strip())
+        except ValueError:
+            continue
+        out.append((f"{period[:4]}-{period[5:7]}-01", value))
+    return sorted(out)
+
+
+_US_FALLBACKS = {
+    "CPIAUCNS": ("BLS", lambda: _fetch_bls_cpi_nsa()),
+    "UNRATE": ("BLS", lambda: _bls_series_points("LNS14000000")),
+    "PCEPILFE": ("BEA", _bea_core_pce_points),
+    "DGS2": ("U.S. Treasury", lambda: _treasury_curve_points("daily_treasury_yield_curve", "2 Yr")),
+    "DGS10": ("U.S. Treasury", lambda: _treasury_curve_points("daily_treasury_yield_curve", "10 Yr")),
+    "DFII5": ("U.S. Treasury", lambda: _treasury_curve_points("daily_treasury_real_yield_curve", "5 YR")),
+    "DFII10": ("U.S. Treasury", lambda: _treasury_curve_points("daily_treasury_real_yield_curve", "10 YR")),
+}
+
+
 def get_us_fred_payload(*, refresh: bool = False) -> dict[str, Any]:
     """US macro drivers from the public FRED CSV (no API key).
 
@@ -456,25 +544,56 @@ def get_us_fred_payload(*, refresh: bool = False) -> dict[str, Any]:
 
     # One series at a time. A parallel fan-out is what this host resets.
     fetched: dict[str, list[tuple[str, float]]] = {}
+    fallback_source: dict[str, str] = {}
+    fred_stalled = False
+    deadline = time.monotonic() + 15.0
     for spec in _US_FRED_SPECS:
         sid = spec["id"]
+        remaining = deadline - time.monotonic()
+        if fred_stalled or remaining <= 0.5:
+            fetched[sid] = []
+            continue
         try:
-            fetched[sid] = fetch_fred_csv(sid, refresh=refresh) or []
+            fetched[sid] = fetch_fred_csv(
+                sid, refresh=refresh, timeout=min(5.0, remaining), budget=remaining
+            ) or []
         except Exception:
             fetched[sid] = []
+        if not fetched[sid] and "timed out" in str(fred_last_error(sid) or ""):
+            # FRED is stalling; the remaining series would each burn the budget.
+            fred_stalled = True
+
+    missing = [spec["id"] for spec in _US_FRED_SPECS if not fetched.get(spec["id"])]
+    missing = [sid for sid in missing if sid in _US_FALLBACKS]
+    if missing:
+        from concurrent.futures import ThreadPoolExecutor
+
+        def _fallback(sid: str):
+            label, fn = _US_FALLBACKS[sid]
+            try:
+                return sid, label, list(fn() or [])
+            except Exception:
+                return sid, label, []
+
+        with ThreadPoolExecutor(max_workers=len(missing)) as pool:
+            for sid, label, rows in pool.map(_fallback, missing):
+                if rows:
+                    fetched[sid] = rows
+                    fallback_source[sid] = label
 
     series: dict[str, Any] = {}
     latest: dict[str, Any] = {}
     for spec in _US_FRED_SPECS:
         points = _fred_display_points(fetched.get(spec["id"]) or [], spec["transform"])
         reason = None if points else (fred_last_error(spec["id"]) or "FRED returned no observations")
+        src_name = fallback_source.get(spec["id"], "FRED")
         series[spec["id"]] = {
             "id": spec["id"],
             "seriesId": spec["id"],
             "label": spec["label"],
             "unit": spec["unit"],
             "transform": spec["transform"],
-            "source": "FRED",
+            "source": src_name,
             "points": points,
             "status": "ok" if points else "NO DATA",
             "reason": reason,
@@ -485,15 +604,15 @@ def get_us_fred_payload(*, refresh: bool = False) -> dict[str, Any]:
             "seriesId": spec["id"],
             "label": spec["label"],
             "unit": spec["unit"],
-            "source": "FRED",
+            "source": src_name,
             "date": last["date"] if last else None,
             "value": last["value"] if last else None,
             "status": "ok" if last else "NO DATA",
             "reason": reason,
         }
 
-    cpi_source = "FRED"
-    cpi_series_id = "CPIAUCNS"
+    cpi_source = fallback_source.get("CPIAUCNS", "FRED")
+    cpi_series_id = _BLS_SERIES if cpi_source == "BLS" else "CPIAUCNS"
     bls_error = None
     cpi_points = series["CPIAUCNS"]["points"]
     if not cpi_points:

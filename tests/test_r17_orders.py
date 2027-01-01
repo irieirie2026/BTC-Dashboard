@@ -28,11 +28,15 @@ def test_cold_start_shell_and_whale_warm_are_tagged():
     api.cache_get = lambda *_a, **_k: None
     api.cache_get_stale = lambda _key: None
     api._kick_snapshot_build = lambda: None
+    saved_cold = api._cold_start_snapshot
+    # The shell is the answer only when the inline cold-start fill finds nothing.
+    api._cold_start_snapshot = lambda: None
     try:
         started = time.time()
         out = api.get_snapshot_payload(refresh=False)
     finally:
         api.cache_get, api.cache_get_stale, api._kick_snapshot_build = saved
+        api._cold_start_snapshot = saved_cold
     assert time.time() - started < 1
     assert out["reason"] == "cold start, warming"
     assert out["unavailable"] is True

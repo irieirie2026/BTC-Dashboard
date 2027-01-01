@@ -12,8 +12,14 @@ import time
 from datetime import datetime
 from typing import Any
 
-import pandas as pd
-import requests
+try:
+    import pandas as pd
+except ImportError:  # Vercel runtime has no third-party packages
+    pd = None
+try:
+    import requests
+except ImportError:  # Vercel runtime has no third-party packages
+    requests = None
 
 from macro_drivers_config import (
     EURO_AREA_LABEL,

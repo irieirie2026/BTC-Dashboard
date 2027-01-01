@@ -888,12 +888,68 @@ def get_liquidations(*, refresh: bool = False) -> dict[str, Any]:
     return _cache_set(key, payload)
 
 
+def _binance_perp(*, timeout: float = 3.5) -> dict[str, Any] | None:
+    """Binance USD-M BTCUSDT perpetual. Primary venue for /api/market/perp.
+
+    premiumIndex carries mark, index, last funding and next funding time.
+    The three public calls run in parallel so the venue costs about one timeout.
+    """
+    from concurrent.futures import ThreadPoolExecutor
+
+    host = "https://fapi.binance.com"
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        prem_f = pool.submit(_fetch_json, f"{host}/fapi/v1/premiumIndex?symbol=BTCUSDT", timeout=timeout)
+        tick_f = pool.submit(_fetch_json, f"{host}/fapi/v1/ticker/24hr?symbol=BTCUSDT", timeout=timeout)
+        oi_f = pool.submit(_fetch_json, f"{host}/fapi/v1/openInterest?symbol=BTCUSDT", timeout=timeout)
+        prem = prem_f.result()
+        try:
+            tick = tick_f.result()
+        except Exception:
+            tick = {}
+        try:
+            oi_raw = oi_f.result()
+        except Exception:
+            oi_raw = {}
+    if not isinstance(prem, dict):
+        return None
+    tick = tick if isinstance(tick, dict) else {}
+    mark = _f(prem.get("markPrice"))
+    last = _f(tick.get("lastPrice")) or mark
+    if last is None:
+        return None
+    index = _f(prem.get("indexPrice"))
+    nxt = prem.get("nextFundingTime")
+    try:
+        nxt_i = int(nxt) if nxt not in (None, "") else None
+    except (TypeError, ValueError):
+        nxt_i = None
+    return {
+        "venue": "Binance",
+        "fallback": False,
+        "lastPrice": last,
+        "markPrice": mark if mark is not None else last,
+        "indexPrice": index,
+        "indexSource": "Binance index",
+        "openInterest": _f(oi_raw.get("openInterest")) if isinstance(oi_raw, dict) else None,
+        "fundingRate": _f(prem.get("lastFundingRate")),
+        "nextFundingTime": nxt_i,
+        "longShortRatio": None,
+        "highPrice": _f(tick.get("highPrice")),
+        "lowPrice": _f(tick.get("lowPrice")),
+        "openPrice": _f(tick.get("openPrice")),
+        "volume": _f(tick.get("volume")),
+        "quoteVolume": _f(tick.get("quoteVolume")),
+    }
+
+
 def get_perp_snapshot(*, refresh: bool = False, allow_stale: bool = False) -> dict[str, Any]:
     """Return the perp quote.
 
-    The open Perp tab reads with allow_stale so an expired entry still carries
-    the last fetchedAt. A live fetch on that path was slow enough for the
-    browser to abort, and the card kept the previous stamp.
+    Binance is the primary venue. OKX, Hyperliquid, then Bybit are fallbacks and
+    keep ``fallback: true``. The open Perp tab reads with allow_stale so an
+    expired entry still carries the last fetchedAt. A live fetch on that path
+    was slow enough for the browser to abort, and the card kept the previous
+    stamp. Freshness comes from the background perp refresher instead.
     """
     key = "market:perp:v3"
     if not refresh:
@@ -910,7 +966,13 @@ def get_perp_snapshot(*, refresh: bool = False, allow_stale: bool = False) -> di
             _CACHE.pop(key, None)
     errors: list[str] = []
     out: dict[str, Any] = {"fetchedAt": _now_iso()}
-    for name, fn in (("okx", _okx_perp), ("hyperliquid", _hl_perp), ("bybit", _bybit_perp)):
+    venues = (
+        ("binance", _binance_perp),
+        ("okx", _okx_perp),
+        ("hyperliquid", _hl_perp),
+        ("bybit", _bybit_perp),
+    )
+    for name, fn in venues:
         try:
             row = fn(timeout=3.5)
             if row and row.get("lastPrice"):
